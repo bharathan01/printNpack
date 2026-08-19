@@ -22,7 +22,7 @@ export default function CategoryCard({
         flex-col
         items-center
         gap-2
-        sm:min-w-42
+        sm:min-w-32
       "
     >
       {/* Image */}
@@ -32,7 +32,7 @@ export default function CategoryCard({
           aspect-square
           w-full
           overflow-hidden
-          rounded-md
+          rounded-full
           bg-brand-beige
           flex
           items-center

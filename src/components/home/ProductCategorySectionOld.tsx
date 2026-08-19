@@ -1,5 +1,5 @@
 import ProductCategoryCard from "../ui/ProductCategoryCard";
-import { productCategories } from "@/src/constants/data/productCategories";
+import { productCategories } from "@/constants/data/productCategories";
 
 function getGridClass(index: number, total: number): string {
   if (total === 1) return "sm:col-span-12";

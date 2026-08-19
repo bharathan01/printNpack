@@ -1,17 +1,17 @@
-import { productCatagory } from "@/src/constants/data/productCategories";
 import Link from "next/link";
 import CategoryCard from "../ui/CategoryCard";
+import { productCatagory } from "@/constants/data/productCategories";
 
 export default function ProductCategorySection() {
   return (
-    <section className="w-full pt-20 pb-20">
+    <section className="w-full py-20">
       <div className="mx-auto  px-4 sm:px-6 lg:px-8">
         <div className="mb-4 flex items-center justify-between">
           <h2 className="heading-2 text-brand-green-dark">Shop by Category</h2>
 
           <Link
             href="/products"
-            className="
+            className=" 
               caption
               flex
               items-center

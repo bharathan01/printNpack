@@ -1,61 +1,51 @@
-import { Feature } from "@/src/types/client/page";
+import Image from "next/image";
+import { Feature } from "@/types/client/page";
 
 interface FeatureCardProps {
-  feature: Feature;
+    feature: Feature;
 }
 
-export default function FeatureCard({ feature }: FeatureCardProps) {
-  const Icon = feature.icon;
+export default function FeatureCard({
+    feature,
+}: FeatureCardProps) {
+    return (
+        <div
+            className="group relative
+                min-h-[175px]
+                flex-1
+                overflow-hidden
+                rounded-[14px]
+                bg-brand-beige
+            "
+        >
+            {/* Content */}
+            <div className="relative z-10 flex h-full min-h-[175px] flex-col  justify-between p-5">
+                <div className="max-w-[55%]">
+                    <h3 className="body-md-medium leading-[1.35] text-foreground">
+                        {feature.title}
+                    </h3>
 
-  return (
-    <div
-      className="
-        flex
-        flex-1
-        flex-col
-        items-center
-        justify-center
-        rounded-[10px]
-        bg-brand-beige
-        px-5
-        py-10
-        text-center
-        transition-all
-        duration-300
-      "
-    >
-      <div
-        className="
-          mb-3
-          flex
-          h-8
-          w-8
-          items-center
-          justify-center
-          rounded-full
-          bg-brand-beige-dark
-        "
-      >
-        <Icon size={40} strokeWidth={1.5} className="text-brand-green-dark" />
-      </div>
-      <h3
-        className="
-          heading-3
-          text-foreground
-        "
-      >
-        {feature.title}
-      </h3>
+                    <p className="mt-2 body-sm text-brand-muted-green">
+                        {feature.description}
+                    </p>
+                </div>
+            </div>
 
-      <p
-        className="
-          mt-2
-          caption
-          text-brand-muted-green
-        "
-      >
-        {feature.description}
-      </p>
-    </div>
-  );
+            {/* Image */}
+            <div className="absolute inset-y-0 right-0 w-[50%]">
+                <Image
+                    src={feature.image}
+                    alt={feature.title}
+                    fill
+                    className="
+                        object-contain
+                        object-right-bottom
+                        transition-transform
+                        duration-500
+                        group-hover:scale-105
+                    "
+                />
+            </div>
+        </div>
+    );
 }

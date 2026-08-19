@@ -1,6 +1,6 @@
 "use client";
 
-import { menuItems } from "@/src/config/menu";
+import { menuItems } from "@/config/menu";
 import Image from "next/image";
 import Link from "next/link";
 

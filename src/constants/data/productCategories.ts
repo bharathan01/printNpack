@@ -1,4 +1,5 @@
-import { ProductCategory } from "@/src/types/client/page";
+import { ProductCategory } from "@/types/client/page";
+
 
 export const productCategories: ProductCategory[] = [
     {
@@ -97,6 +98,36 @@ export const productCatagory = [
     },
     {
         id: 8,
+        title: "Paper Bags",
+        image: "/images/paperbag.png",
+        href: "/products/paper-bags",
+    },
+    {
+        id: 9,
+        title: "Paper Bags",
+        image: "/images/paperbag.png",
+        href: "/products/paper-bags",
+    },
+    {
+        id: 10,
+        title: "Paper Bags",
+        image: "/images/paperbag.png",
+        href: "/products/paper-bags",
+    },
+    {
+        id: 21,
+        title: "Paper Bags",
+        image: "/images/paperbag.png",
+        href: "/products/paper-bags",
+    },
+    {
+        id: 33,
+        title: "Paper Bags",
+        image: "/images/paperbag.png",
+        href: "/products/paper-bags",
+    },
+    {
+        id: 29,
         title: "Paper Bags",
         image: "/images/paperbag.png",
         href: "/products/paper-bags",

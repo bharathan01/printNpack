@@ -1,29 +1,30 @@
+import { Feature } from "@/types/client/page";
 
-import { Feature } from "@/src/types/client/page";
-import {
-    Scale,
-    Globe,
-    Clock3,
-} from "lucide-react";
 
 
 export const features: Feature[] = [
     {
         id: 1,
-        title: "Unmatched Quality",
-        description: "Sourced from the finest materials globally.",
-        icon: Scale,
+        title: "Summer Collection 2024",
+        description: "Fresh styles for every moment.",
+        image: "/images/hero-packaging.png",
     },
     {
         id: 2,
-        title: "Eco-Conscious",
-        description: "Sustainable options without compromising luxury.",
-        icon: Globe,
+        title: "Men's Essentials",
+        description: "Timeless looks for every man.",
+        image: "/images/hero-packaging.png",
     },
     {
         id: 3,
-        title: "Rapid Prototyping",
-        description: "Fast turnarounds to bring your vision to life quickly.",
-        icon: Clock3,
+        title: "Big Sale Up to 50% Off",
+        description: "Don't miss out on exclusive deals!",
+        image: "/images/hero-packaging.png",
+    },
+    {
+        id: 4,
+        title: "Big Sale Up to 50% Off",
+        description: "Don't miss out on exclusive deals!",
+        image: "/images/hero-packaging.png",
     },
 ];
