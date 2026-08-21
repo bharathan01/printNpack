@@ -46,5 +46,16 @@ export interface ProductDetailsProps {
     unit?: string;
     images: StaticImageData[];
     category?: string;
+    slug?:string
   };
+}
+
+export interface CartItem {
+  id: number;
+  name: string;
+  image: StaticImageData;
+  price: number;
+  quantity: number;
+  unit: string;
+  variant?: string;
 }

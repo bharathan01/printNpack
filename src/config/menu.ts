@@ -16,3 +16,50 @@ export const menuItems = [
     href: "/about",
   },
 ];
+
+export const adminSidebarItems = [
+  {
+    label: "Dashboard",
+    href: "/admin/dashbaord",
+    icon: "LayoutDashboard",
+    description: "Dashboard overview and actions",
+  },
+  {
+    label: "Users",
+    href: "/admin/users-details",
+    icon: "Users",
+    description: "Manage user accounts and details",
+  },
+  {
+    label: "Users Analytics",
+    href: "/admin/users-analytics",
+    icon: "BarChart3",
+    description: "Analyze user registration and activity trends",
+  },
+  {
+    label: "Products",
+    href: "/admin/products",
+    icon: "Package",
+    description: "Manage product catalog, prices, and stock",
+  },
+  {
+    label: "Orders",
+    href: "/admin/orders",
+    icon: "ShoppingBag",
+    description: "Track and manage customer orders",
+  },
+  {
+    label: "Enquiry",
+    href: "/admin/enquiry",
+    icon: "MessageSquare",
+    description: "Review and respond to customer inquiries",
+  },
+  {
+    label: "Settings",
+    href: "/admin/admin-settings",
+    icon: "Settings",
+    description: "Configure system preferences and administrator settings",
+  },
+];
+
+export const adminMenu = adminSidebarItems;

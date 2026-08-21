@@ -12,6 +12,7 @@ import bag1 from "@/assets/products/bag-1.jpg";
 import bag2 from "@/assets/products/bag-2.jpg";
 import bag3 from "@/assets/products/bag-3.jpg";
 import bag4 from "@/assets/products/bag-4.jpg";
+import { CartItem } from "@/types/client/page";
 
 export const services = [
   {
@@ -163,5 +164,97 @@ export const bagFeatures = [
     icon: ShieldCheck,
     title: "Quality Assured",
     description: "Consistent quality in every order",
+  },
+];
+
+export const bagExamples = [
+  {
+    id: 1,
+    image: bag1,
+    alt: "Custom printed Eclipse paper bag",
+  },
+  {
+    id: 2,
+    image: bag2,
+    alt: "Content That Clicks printed paper bag",
+  },
+  {
+    id: 3,
+    image: bag3,
+    alt: "Sweet Coffee Break printed paper bag",
+  },
+  {
+    id: 4,
+    image: bag4,
+    alt: "Book Fair custom printed paper bag",
+  },
+];
+
+export const productFaqs = [
+  {
+    id: 1,
+    question: "What is the minimum order quantity?",
+    answer:
+      "The minimum order quantity varies depending on the product, size, material and customization requirements. MOQ details are shown on each product page.",
+  },
+  {
+    id: 2,
+    question: "Can I customize the product with my logo?",
+    answer:
+      "Yes. We offer custom printing and branding options for selected packaging products. You can contact us with your logo, artwork and quantity requirements.",
+  },
+  {
+    id: 3,
+    question: "What materials are available?",
+    answer:
+      "Depending on the product, we offer kraft paper, coated paper, recycled materials and other packaging options designed for different business needs.",
+  },
+  {
+    id: 4,
+    question: "How long does production and delivery take?",
+    answer:
+      "Production time depends on the order quantity and customization requirements. Once your requirements are confirmed, we will provide an estimated production and delivery timeline.",
+  },
+  {
+    id: 5,
+    question: "Can I request a custom size?",
+    answer:
+      "Yes. For bulk and custom orders, we can discuss different sizes, materials, printing and finishing options based on your packaging requirements.",
+  },
+  {
+    id: 6,
+    question: "How can I get a quote?",
+    answer:
+      "You can use the Get a Quote button on the product page and send us your required quantity, size and customization details. Our team will get back to you with pricing.",
+  },
+];
+
+export const initialCartItems: CartItem[] = [
+  {
+    id: 1,
+    name: "Premium Custom Paper Bags",
+    image: bag4,
+    price: 0.85,
+    quantity: 500,
+    unit: "piece",
+    variant: "Kraft Paper",
+  },
+  {
+    id: 2,
+    name: "Printed Flat Handle Bags",
+    image: bag3,
+    price: 0.95,
+    quantity: 300,
+    unit: "piece",
+    variant: "Custom Print",
+  },
+  {
+    id: 3,
+    name: "Eco-Friendly Carry Bags",
+    image: bag1,
+    price: 0.75,
+    quantity: 500,
+    unit: "piece",
+    variant: "Recycled Paper",
   },
 ];

@@ -4,15 +4,11 @@ import { menuItems } from "@/config/menu";
 import Image from "next/image";
 import Link from "next/link";
 
-
 export default function Header() {
   return (
     <header className="w-full  bg-background">
       <div className="mx-auto flex h-[72px] w-full max-w-[1440px] items-center px-6 lg:px-10">
-        <Link
-          href="/"
-          className="relative z-10 flex shrink-0 items-center"
-        >
+        <Link href="/" className="relative z-10 flex shrink-0 items-center">
           <div className="relative h-8 w-32">
             <Image
               src="/images/logo-placeholder.png"
@@ -43,7 +39,6 @@ export default function Header() {
 
         {/* Right Actions */}
         <div className="ml-auto flex items-center gap-5">
-
           {/* Login */}
           <Link
             href="/login"
@@ -85,18 +80,8 @@ export default function Header() {
                 strokeLinecap="round"
                 strokeLinejoin="round"
               />
-              <circle
-                cx="9"
-                cy="20"
-                r="1.3"
-                fill="currentColor"
-              />
-              <circle
-                cx="18"
-                cy="20"
-                r="1.3"
-                fill="currentColor"
-              />
+              <circle cx="9" cy="20" r="1.3" fill="currentColor" />
+              <circle cx="18" cy="20" r="1.3" fill="currentColor" />
             </svg>
 
             {/* Cart count */}

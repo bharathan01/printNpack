@@ -2,92 +2,96 @@ import { sizeChart } from "@/constants/data/products";
 
 export default function SizeChartSection() {
   return (
-    <section className="w-full bg-brand-white py-12">
-      <div className="mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="w-full bg-brand-white py-12 sm:py-16">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Heading */}
-        <div className="mb-8">
-          <h2 className="text-[32px] font-bold leading-tight text-brand-green-dark sm:text-[40px]">
+        <div className="mb-7 w-full">
+          <h2 className="text-[28px] font-bold text-center leading-tight text-brand-green-dark sm:text-[40px]">
             Flat Handle Bag Dimensions & Sizes
           </h2>
 
-          <p className="mt-4 max-w-4xl text-[17px] leading-relaxed text-brand-muted-green sm:text-[20px]">
-            Medium is the most popular size for Irish cafés and delis. Read our{" "}
-            paper bags with logo guide to compare flat handle, twisted handle,
-            and SOS styles.
+          <p className="mt-3 max-w-6xl text-[16px] text-center leading-relaxed  sm:text-[18px]">
+            Medium is the most popular size for cafés and delis. Read our paper<br/>
+            bags with logo guide to compare flat handle, twisted handle, and SOS
+            styles.
           </p>
         </div>
 
-        {/* Table */}
-        <div
-          className="
-            overflow-hidden
-            rounded-[18px]
-            border
-            border-brand-border/40
-            bg-brand-white
-          "
-        >
-          {/* Table Header */}
+        {/* Table Container */}
+        <div className="w-full overflow-x-auto">
           <div
             className="
-              grid
-              grid-cols-[105px_155px_1fr]
-              gap-4
-              border-b
-              border-brand-border/50
-              bg-brand-beige
-              px-5
-              py-4
-              sm:grid-cols-[160px_220px_1fr]
-              sm:px-6
+              min-w-[650px]
+              overflow-hidden
+              rounded-[18px]
+              border
+              border-brand-border/40
+              bg-brand-white
             "
           >
-            <div className="text-[15px] font-semibold text-brand-green-dark">
-              Size
-            </div>
-
-            <div className="text-[15px] font-semibold text-brand-green-dark">
-              Dimensions
-            </div>
-
-            <div className="text-[15px] font-semibold text-brand-green-dark">
-              Best for
-            </div>
-          </div>
-
-          {/* Table Rows */}
-          {sizeChart.map((item) => (
+            {/* Table Header */}
             <div
-              key={item.size}
               className="
                 grid
-                grid-cols-[105px_155px_1fr]
+                grid-cols-[140px_180px_1fr]
                 gap-4
                 border-b
-                border-brand-border/40
+                border-brand-border/50
+                bg-brand-beige
                 px-5
-                py-5
-                last:border-b-0
-                sm:grid-cols-[160px_220px_1fr]
+                py-4
                 sm:px-6
               "
             >
-              {/* Size */}
-              <div className="text-[15px] font-semibold text-brand-green-dark sm:text-[17px]">
-                {item.size}
+              <div className="text-[14px] font-semibold text-brand-green-dark sm:text-[15px]">
+                Size
               </div>
 
-              {/* Dimensions */}
-              <div className="text-[14px] leading-relaxed text-brand-muted-green sm:text-[16px]">
-                {item.dimensions}
+              <div className="text-[14px] font-semibold text-brand-green-dark sm:text-[15px]">
+                Dimensions
               </div>
 
-              {/* Best For */}
-              <div className="text-[14px] leading-relaxed text-brand-muted-green sm:text-[16px]">
-                {item.bestFor}
+              <div className="text-[14px] font-semibold text-brand-green-dark sm:text-[15px]">
+                Best for
               </div>
             </div>
-          ))}
+
+            {/* Table Rows */}
+            {sizeChart.map((item) => (
+              <div
+                key={item.size}
+                className="
+                  grid
+                  grid-cols-[140px_180px_1fr]
+                  gap-4
+                  border-b
+                  border-brand-border/40
+                  px-5
+                  py-4
+                  transition-colors
+                  last:border-b-0
+                  hover:bg-brand-beige/40
+                  sm:px-6
+                  sm:py-5
+                "
+              >
+                {/* Size */}
+                <div className="text-[14px] font-semibold text-brand-green-dark sm:text-[16px]">
+                  {item.size}
+                </div>
+
+                {/* Dimensions */}
+                <div className="text-[14px] leading-relaxed text-brand-muted-green sm:text-[16px]">
+                  {item.dimensions}
+                </div>
+
+                {/* Best For */}
+                <div className="text-[14px] leading-relaxed text-brand-muted-green sm:text-[16px]">
+                  {item.bestFor}
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

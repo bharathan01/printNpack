@@ -1,4 +1,4 @@
-import { ProductCategory } from "@/src/types/client/page";
+import { ProductCategory } from "@/types/client/page";
 import Image from "next/image";
 
 interface ProductCategoryCardProps {

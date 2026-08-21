@@ -17,13 +17,14 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import { ProductDetailsProps } from "@/types/client/page";
+import { useRouter } from "next/navigation";
 
 export default function ProductDetailsSection({
   product,
 }: ProductDetailsProps) {
   const [activeImage, setActiveImage] = useState(0);
   const [quantity, setQuantity] = useState(1);
-
+  const router = useRouter();
   const unit = product.unit || "piece";
 
   const handleNext = () => {
@@ -323,23 +324,24 @@ export default function ProductDetailsSection({
             <button
               type="button"
               className="
-      flex
-      h-11
-      items-center
-      justify-center
-      gap-2
-      rounded-full
-      border
-      border-brand-green
-      px-4
-      text-[13px]
-      font-semibold
-      text-brand-green
-      transition-all
-      duration-300
-      hover:bg-brand-green
-      hover:text-brand-white
-    "
+                flex
+                h-11
+                items-center
+                justify-center
+                gap-2
+                rounded-full
+                border
+                border-brand-green
+                px-4
+                text-[13px]
+                font-semibold
+                text-brand-green
+                transition-all
+                duration-300
+                hover:bg-brand-green
+                hover:text-brand-white
+              "
+              onClick={() => router.push(`/cart/${product.slug}`)}
             >
               <ShoppingCart size={16} />
               Add to Cart
@@ -347,7 +349,7 @@ export default function ProductDetailsSection({
 
             {/* Buy Now */}
             <Link
-              href="/checkout"
+              href={`/checkout/${product.slug}`}
               className="
       flex
       h-11

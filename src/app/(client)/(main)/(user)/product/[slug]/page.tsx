@@ -4,6 +4,9 @@ import ProductDetailsSection from "@/components/productDetails/ProductDetailsSec
 import { products } from "@/constants/data/products";
 import SizeChartSection from "@/components/productDetails/SizeChartSection";
 import BagFeaturesSection from "@/components/productDetails/BagFeaturesSection";
+import PrintedBagExamplesSection from "@/components/productDetails/PrintedBagExamplesSection";
+import ProductFaqSection from "@/components/productDetails/ProductFaqSection";
+import RelatedProductsSection from "@/components/productDetails/RelatedProductsSection";
 
 interface ProductPageProps {
   params: Promise<{
@@ -23,8 +26,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
   return (
     <>
       <ProductDetailsSection product={product} />;
-      <BagFeaturesSection/>
+      <BagFeaturesSection />
       <SizeChartSection />
+      <PrintedBagExamplesSection />
+      <ProductFaqSection />
+      <RelatedProductsSection />
     </>
   );
 }
