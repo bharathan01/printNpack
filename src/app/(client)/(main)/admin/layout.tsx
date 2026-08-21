@@ -11,14 +11,8 @@ export default function AdminLayout({
       <AdminSidebar />
       <div className="flex h-full flex-col overflow-hidden lg:ml-[260px]">
         <AdminHeader />
-        <main
-          className="flex-1 overflow-y-auto"
-          style={{ backgroundColor: "var(--secondary)" }}
-        >
-          {children}
-        </main>
+        <main className="flex-1 overflow-y-auto">{children}</main>
       </div>
     </div>
   );
 }
-

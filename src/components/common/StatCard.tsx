@@ -1,6 +1,7 @@
-import type { LucideIcon } from "lucide-react";
+import type { DashboardStat } from "@/types/dashboard";
+import type { UserStat } from "@/types/users";
 
-type StatCardProps = { icon: LucideIcon; label: string; value: string };
+type StatCardProps = DashboardStat | UserStat;
 
 export default function StatCard({ icon: Icon, label, value }: StatCardProps) {
   return (
@@ -9,7 +10,9 @@ export default function StatCard({ icon: Icon, label, value }: StatCardProps) {
         <Icon aria-hidden="true" className="size-5" strokeWidth={1.8} />
       </div>
       <p className="text-sm font-medium text-brand-muted-green">{label}</p>
-      <p className="mt-1 text-3xl font-semibold tracking-tight text-brand-green">{value}</p>
+      <p className="mt-1 text-3xl font-semibold tracking-tight text-brand-green">
+        {value}
+      </p>
     </article>
   );
 }
