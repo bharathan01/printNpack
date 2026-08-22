@@ -10,7 +10,7 @@ import PaymentFilters from "./PaymentFilters";
 import PaymentTable from "./PaymentTable";
 import PaymentDetailDrawer from "./PaymentDetailDrawer";
 
-const TABLE_LIMIT = 20;
+const TABLE_LIMIT = 10;
 
 export default function PaymentSummarySection() {
   const [dateRange, setDateRange] = useState<PaymentDateRange>("Last 7 Days");
@@ -22,20 +22,22 @@ export default function PaymentSummarySection() {
   const [viewingPayment, setViewingPayment] = useState<Payment | null>(null);
 
   const filteredPayments = useMemo(() => {
-    return initialPayments.filter((p) => {
-      if (statusFilter !== "All" && p.status !== statusFilter) return false;
-      if (methodFilter !== "All" && p.method !== methodFilter) return false;
-      if (search) {
-        const q = search.toLowerCase();
-        const matchesSearch =
-          p.id.toLowerCase().includes(q) ||
-          p.orderId.toLowerCase().includes(q) ||
-          p.customer.name.toLowerCase().includes(q) ||
-          p.transactionId.toLowerCase().includes(q);
-        if (!matchesSearch) return false;
-      }
-      return true;
-    });
+    return initialPayments
+      .filter((p) => {
+        if (statusFilter !== "All" && p.status !== statusFilter) return false;
+        if (methodFilter !== "All" && p.method !== methodFilter) return false;
+        if (search) {
+          const q = search.toLowerCase();
+          const matchesSearch =
+            p.id.toLowerCase().includes(q) ||
+            p.orderId.toLowerCase().includes(q) ||
+            p.customer.name.toLowerCase().includes(q) ||
+            p.transactionId.toLowerCase().includes(q);
+          if (!matchesSearch) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => new Date(b.paymentDate).getTime() - new Date(a.paymentDate).getTime());
   }, [search, statusFilter, methodFilter]);
 
   const displayedPayments = filteredPayments.slice(0, TABLE_LIMIT);
@@ -67,7 +69,7 @@ export default function PaymentSummarySection() {
         <div className="flex flex-col gap-4 p-5 sm:p-6 lg:flex-row lg:items-center lg:justify-between">
           <div>
             <h2 className="text-lg font-semibold text-brand-green">Payment Transactions</h2>
-            <p className="mt-1 text-sm text-brand-muted-green">Showing first {TABLE_LIMIT} records</p>
+            <p className="mt-1 text-sm text-brand-muted-green">Showing latest {TABLE_LIMIT} records</p>
           </div>
           <Link
             className="shrink-0 rounded-lg border border-brand-green px-3 py-1.5 text-xs font-semibold text-brand-green transition-colors hover:bg-brand-green hover:text-brand-white"

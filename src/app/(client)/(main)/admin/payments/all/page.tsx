@@ -22,20 +22,22 @@ export default function AllPaymentsPage() {
   const [viewingPayment, setViewingPayment] = useState<Payment | null>(null);
 
   const filteredPayments = useMemo(() => {
-    return initialPayments.filter((p) => {
-      if (statusFilter !== "All" && p.status !== statusFilter) return false;
-      if (methodFilter !== "All" && p.method !== methodFilter) return false;
-      if (search) {
-        const q = search.toLowerCase();
-        const matchesSearch =
-          p.id.toLowerCase().includes(q) ||
-          p.orderId.toLowerCase().includes(q) ||
-          p.customer.name.toLowerCase().includes(q) ||
-          p.transactionId.toLowerCase().includes(q);
-        if (!matchesSearch) return false;
-      }
-      return true;
-    });
+    return initialPayments
+      .filter((p) => {
+        if (statusFilter !== "All" && p.status !== statusFilter) return false;
+        if (methodFilter !== "All" && p.method !== methodFilter) return false;
+        if (search) {
+          const q = search.toLowerCase();
+          const matchesSearch =
+            p.id.toLowerCase().includes(q) ||
+            p.orderId.toLowerCase().includes(q) ||
+            p.customer.name.toLowerCase().includes(q) ||
+            p.transactionId.toLowerCase().includes(q);
+          if (!matchesSearch) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => new Date(b.paymentDate).getTime() - new Date(a.paymentDate).getTime());
   }, [search, statusFilter, methodFilter]);
 
   const totalPages = Math.max(1, Math.ceil(filteredPayments.length / PER_PAGE));
