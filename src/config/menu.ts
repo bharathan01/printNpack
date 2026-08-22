@@ -43,10 +43,28 @@ export const adminSidebarItems = [
     description: "Manage product catalog, prices, and stock",
   },
   {
+    label: "Category",
+    href: "/admin/categories",
+    icon: "Folder",
+    description: "Manage product categories",
+  },
+  {
+    label: "Sub Category",
+    href: "/admin/sub-categories",
+    icon: "FolderPlus",
+    description: "Manage product sub-categories",
+  },
+  {
     label: "Orders",
     href: "/admin/orders",
     icon: "ShoppingBag",
     description: "Track and manage customer orders",
+  },
+  {
+    label: "Payment",
+    href: "/admin/payments",
+    icon: "CreditCard",
+    description: "Track and review payment transactions",
   },
   {
     label: "Enquiry",

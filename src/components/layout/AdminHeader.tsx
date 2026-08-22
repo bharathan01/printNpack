@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter, usePathname } from "next/navigation";
 import { User, LogOut, ChevronDown } from "lucide-react";
 import { adminSidebarItems } from "@/config/menu";
-import LogoutModal from "@/components/common/LogoutModal";
+import ConfirmationModal from "@/components/common/ConfirmationModal";
 
 export default function AdminHeader() {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
@@ -14,9 +14,11 @@ export default function AdminHeader() {
   const router = useRouter();
   const pathname = usePathname();
 
-  const activeItem = adminSidebarItems.find((item) => item.href === pathname) || {
+  const activeItem = adminSidebarItems.find((item) => 
+    pathname === item.href || pathname.startsWith(item.href + "/")
+  ) || {
     label: "Admin Workspace",
-    description: "Dashboard overview and actions",
+    description: "Overview and actions",
   };
 
   useEffect(() => {
@@ -206,10 +208,15 @@ export default function AdminHeader() {
       </header>
 
       {/* Logout Confirmation Modal */}
-      <LogoutModal 
+      <ConfirmationModal 
         isOpen={isLogoutModalOpen} 
         onClose={() => setIsLogoutModalOpen(false)} 
         onConfirm={handleLogout} 
+        title="Confirm Log Out"
+        message="Are you sure you want to log out of the Admin Panel? You will need to re-verify your identity to access these resources."
+        confirmText="Yes, Log Out"
+        cancelText="Cancel"
+        type="danger"
       />
     </>
   );

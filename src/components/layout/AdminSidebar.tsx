@@ -10,7 +10,10 @@ import {
   Package, 
   ShoppingBag, 
   MessageSquare, 
-  Settings 
+  Settings,
+  Folder,
+  FolderPlus,
+  CreditCard
 } from "lucide-react";
 
 import { adminSidebarItems } from "@/config/menu";
@@ -23,6 +26,9 @@ const iconMap = {
   ShoppingBag: ShoppingBag,
   MessageSquare: MessageSquare,
   Settings: Settings,
+  Folder: Folder,
+  FolderPlus: FolderPlus,
+  CreditCard: CreditCard,
 };
 
 export default function AdminSidebar() {

@@ -1,3 +1,5 @@
+import AnalyticsDashboard from "@/components/analytics/AnalyticsDashboard";
+
 export default function UserAnalytics() {
-  return <div>UserAnalytics</div>;
+  return <AnalyticsDashboard />;
 }

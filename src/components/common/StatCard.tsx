@@ -1,7 +1,6 @@
-import type { DashboardStat } from "@/types/dashboard";
-import type { UserStat } from "@/types/users";
+import type { LucideIcon } from "lucide-react";
 
-type StatCardProps = DashboardStat | UserStat;
+type StatCardProps = { icon: LucideIcon; label: string; value: string };
 
 export default function StatCard({ icon: Icon, label, value }: StatCardProps) {
   return (

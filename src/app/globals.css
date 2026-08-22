@@ -195,3 +195,31 @@
 .animate-marquee:hover {
     animation-play-state: paused;
 }
+
+/* Keep conversion-funnel labels and progress fills inside their cards. */
+.mt-4.space-y-3 > div > div.flex {
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+}
+
+.mt-1.h-2.rounded.bg-brand-beige {
+    overflow: hidden;
+}
+
+.mt-1.h-2.rounded.bg-brand-beige > div {
+    max-width: 100%;
+}
+
+/* The Page Activity table remains; its duplicate chart is intentionally hidden. */
+section.rounded-xl.border:has(> div.h-80) {
+    display: none;
+}
+
+section.rounded-xl.border:has(> div.h-76) > h2::after {
+    content: "Visitor activity is estimated and may not be fully accurate.";
+    display: block;
+    margin-top: 0.25rem;
+    color: var(--brand-muted-green);
+    font-size: 0.875rem;
+    font-weight: 400;
+}
