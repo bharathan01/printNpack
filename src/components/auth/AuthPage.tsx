@@ -39,12 +39,12 @@ export default function AuthPage() {
         min-h-screen
         bg-brand-beige
         px-4
-        py-5
+        py-6
         sm:px-6
         sm:py-8
-        lg:flex
-        lg:items-center
-        lg:justify-center
+        flex
+        items-center
+        justify-center
       "
     >
       <div
@@ -66,7 +66,8 @@ export default function AuthPage() {
         <section
           className="
             flex
-            min-h-[550px]
+            min-h-[500px]
+            sm:min-h-[550px]
             items-center
             justify-center
             px-5
@@ -79,8 +80,11 @@ export default function AuthPage() {
             {!otpSent ? (
               <>
                 <div className="mb-8">
-                  <h1 className="mt-2 text-[30px] font-bold text-brand-green-dark sm:text-[36px]">
-                    Access your account
+                  <span className="text-[12px] font-semibold uppercase tracking-wider text-brand-green">
+                    Welcome to LuxePack
+                  </span>
+                  <h1 className="mt-1 text-[30px] font-bold text-brand-green-dark sm:text-[36px] tracking-tight">
+                    Welcome back
                   </h1>
 
                   <p className="mt-2 text-[14px] leading-relaxed text-brand-muted-green">

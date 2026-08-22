@@ -4,10 +4,6 @@ export const menuItems = [
     href: "/products",
   },
   {
-    label: "Custom Bags",
-    href: "/custom-bags",
-  },
-  {
     label: "About",
     href: "/about-us",
   },

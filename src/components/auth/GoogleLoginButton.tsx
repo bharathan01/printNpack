@@ -1,7 +1,14 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+
 export default function GoogleLoginButton() {
+  const router = useRouter();
+
   const handleGoogleLogin = () => {
     // Google authentication logic
     console.log("Continue with Google");
+    router.push("/admin/dashbaord");
   };
 
   return (

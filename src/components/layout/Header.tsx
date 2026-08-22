@@ -3,31 +3,36 @@
 import { menuItems } from "@/config/menu";
 import Image from "next/image";
 import Link from "next/link";
+import { useState, useEffect } from "react";
 
 export default function Header() {
+  const [isOpen, setIsOpen] = useState(false);
+
+  // Disable scroll when mobile menu is open
+  useEffect(() => {
+    if (isOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [isOpen]);
+
   return (
-    <header className="w-full  bg-background">
-      <div className="mx-auto flex h-[72px] w-full max-w-[1440px] items-center px-6 lg:px-10">
+    <header className="w-full bg-background relative z-50">
+      <div className="mx-auto flex h-[72px] w-full max-w-[1440px] items-center justify-between px-6 lg:px-10">
+        {/* Logo */}
         <Link href="/" className="relative z-10 flex shrink-0 items-center">
-          <div className="relative ">
-            {/* <Image
-              src="/images/logo-placeholder.png"
-              alt="LuxePack"
-              fill
-              className="object-contain object-left"
-            /> */}
-            <h2
-              className="
-              text-brand-green
-                // text-[34px]
-                font-bold
-              "
-            >
+          <div className="relative">
+            <h2 className="text-brand-green font-bold text-xl md:text-2xl">
               LuxePack
             </h2>
           </div>
         </Link>
 
+        {/* Desktop Navigation */}
         <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-8 md:flex">
           {menuItems.map((item) => (
             <Link
@@ -38,20 +43,26 @@ export default function Header() {
                 whitespace-nowrap
                 body-sm
                 text-foreground
+                transition-colors
                 duration-200
+                hover:text-brand-green
+                group
               "
             >
               {item.label}
+              <span className="absolute -bottom-1 left-0 h-[2px] w-0 bg-brand-green transition-all duration-300 group-hover:w-full" />
             </Link>
           ))}
         </nav>
 
         {/* Right Actions */}
-        <div className="ml-auto flex items-center gap-5">
-          {/* Login */}
+        <div className="flex items-center gap-4 md:gap-5">
+          {/* Login (Desktop) */}
           <Link
             href="/login"
             className="
+              hidden
+              md:inline-flex
               rounded-full
               border
               border-foreground
@@ -72,7 +83,7 @@ export default function Header() {
           <Link
             href="/cart"
             aria-label="Shopping cart"
-            className="relative flex h-9 w-9 items-center justify-center"
+            className="relative flex h-9 w-9 items-center justify-center hover:text-brand-green transition-colors duration-200"
           >
             <svg
               width="22"
@@ -115,8 +126,111 @@ export default function Header() {
               0
             </span>
           </Link>
+
+          {/* Hamburger Button (Mobile) */}
+          <button
+            onClick={() => setIsOpen(true)}
+            className="flex h-9 w-9 items-center justify-center text-foreground hover:text-brand-green md:hidden transition-colors duration-200 focus:outline-none"
+            aria-label="Open menu"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M4 6H20M4 12H20M4 18H20"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      {/* Full-Screen Mobile Menu Overlay */}
+      <div
+        className={`fixed inset-0 z-50 flex flex-col bg-background/98 backdrop-blur-md transition-all duration-300 ease-in-out md:hidden ${
+          isOpen ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-4 pointer-events-none"
+        }`}
+      >
+        {/* Mobile Overlay Header */}
+        <div className="relative z-10 flex h-[72px] shrink-0 items-center justify-between px-6">
+          <Link
+            href="/"
+            onClick={() => setIsOpen(false)}
+            className="relative z-10 flex shrink-0 items-center"
+          >
+            <h2 className="text-brand-green font-bold text-xl">LuxePack</h2>
+          </Link>
+          <button
+            onClick={() => setIsOpen(false)}
+            className="relative z-10 flex h-9 w-9 items-center justify-center rounded-full bg-foreground/5 text-foreground hover:bg-foreground/10 hover:text-brand-green transition-all duration-200 focus:outline-none"
+            aria-label="Close menu"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M18 6L6 18M6 6L18 18"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        {/* Mobile Navigation Links - Vertically and Horizontally Centered */}
+        <div className="flex-1 flex flex-col items-center justify-center gap-8 px-6 pb-[72px]">
+          <nav className="flex flex-col items-center gap-8">
+            {menuItems.map((item, idx) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={() => setIsOpen(false)}
+                style={{
+                  transitionDelay: isOpen ? `${idx * 75}ms` : "0ms",
+                }}
+                className={`group relative text-3xl font-semibold text-foreground transition-all duration-300 hover:text-brand-green ${
+                  isOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+                }`}
+              >
+                {item.label}
+                <span className="absolute -bottom-2 left-1/2 h-[3px] w-0 -translate-x-1/2 bg-brand-green transition-all duration-300 group-hover:w-8" />
+              </Link>
+            ))}
+          </nav>
+
+          {/* Action inside mobile menu */}
+          <div
+            style={{
+              transitionDelay: isOpen ? `${menuItems.length * 75}ms` : "0ms",
+            }}
+            className={`transition-all duration-300 ${
+              isOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+            }`}
+          >
+            <Link
+              href="/login"
+              onClick={() => setIsOpen(false)}
+              className="mt-6 inline-flex rounded-full border border-foreground bg-foreground px-10 py-3.5 text-lg font-medium text-background hover:bg-background hover:text-foreground transition-all duration-300 shadow-md hover:shadow-lg"
+            >
+              Login
+            </Link>
+          </div>
         </div>
       </div>
     </header>
   );
 }
+
