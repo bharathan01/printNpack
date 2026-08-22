@@ -12,7 +12,7 @@ export interface ProductCategory {
   title: string;
   subtitle: string;
   description: string;
-  image: string;
+  image: StaticImageData;
 }
 export interface PopularProduct {
   id: number;
@@ -20,7 +20,7 @@ export interface PopularProduct {
   subtitle: string;
   description: string;
   price: number;
-  image: string;
+  image: StaticImageData;
   badge?: string;
   brand?: string;
   href: string;

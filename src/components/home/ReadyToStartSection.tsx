@@ -85,7 +85,7 @@ export default function ReadyToStartSection() {
           </p>
 
           <Link
-            href="/contact"
+            href="/contact-us"
             className="
               group
               mt-8

@@ -7,17 +7,23 @@ import ProductCategorySectionOld from "@/components/home/ProductCategorySectionO
 import ProductListSection from "@/components/home/ProductListSection";
 import ReadyToStartSection from "@/components/home/ReadyToStartSection";
 import MaterialShowcaseSection from "@/components/home/MaterialExplainSection";
+import HowItWorksSection from "@/components/home/HowItWorksSection";
+import TestimonialsSection from "@/components/home/TestimonialsSection";
+import EfficiencySection from "@/components/home/EfficiencySection";
 
 export default function Home() {
   return (
     <>
       <HeroSection />
+      <HowItWorksSection />
+      {/* <FeaturesSection /> */}
       <ProductCategorySection />
-      <FeaturesSection />
       <MostPopularSection />
-      <ProductCategorySectionOld />
-      <MaterialShowcaseSection />
       <ProductListSection />
+      <ProductCategorySectionOld />
+      {/* <MaterialShowcaseSection /> */}
+      <EfficiencySection />
+      <TestimonialsSection />
       <ReadyToStartSection />
       <FAQSection />
     </>

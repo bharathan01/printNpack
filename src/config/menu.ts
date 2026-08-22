@@ -8,12 +8,12 @@ export const menuItems = [
     href: "/custom-bags",
   },
   {
-    label: "How It Works",
-    href: "/how-it-works",
+    label: "About",
+    href: "/about-us",
   },
   {
-    label: "About",
-    href: "/about",
+    label: "Contact Us",
+    href: "/contact-us",
   },
 ];
 

@@ -1,4 +1,8 @@
 import { ProductListItem } from "@/types/client/page";
+import { ClipboardList, PackageSearch, Truck } from "lucide-react";
+import howItWorks_1 from "@/assets/hero/howitworks_1.png";
+import howItWorks_2 from "@/assets/hero/howitworks_2.png";
+import howItWorks_3 from "@/assets/hero/howitworks_3.png";
 
 export const materials = [
   {
@@ -109,6 +113,36 @@ export const materials = [
         value: "Shipping",
       },
     ],
+  },
+];
+
+export const processSteps = [
+  {
+    step: "01",
+    title: "Choose Your Packaging",
+    description:
+      "Browse our range of packaging products and select the size, material, and quantity that fits your business.",
+    icon: ClipboardList,
+    image: howItWorks_1,
+    featured: false,
+  },
+  {
+    step: "02",
+    title: "Customize Your Order",
+    description:
+      "Add your branding, custom printing, specifications, and product requirements for a packaging solution made for you.",
+    icon: PackageSearch,
+    image: howItWorks_2,
+    featured: true,
+  },
+  {
+    step: "03",
+    title: "We Deliver to You",
+    description:
+      "Once your order is ready, we carefully pack and deliver your products safely to your business or preferred location.",
+    icon: Truck,
+    image: howItWorks_3,
+    featured: false,
   },
 ];
 
@@ -253,5 +287,40 @@ export const faqs = [
     question: "Is my project data secure?",
     answer:
       "Yes. We take security seriously and follow appropriate practices to help keep your project information protected.",
+  },
+];
+
+export const testimonials = [
+  {
+    id: 1,
+    quote:
+      "The packaging quality exceeded our expectations. Everything arrived exactly as designed and gave our products a much more premium feel.",
+    name: "Emma Rodriguez",
+    role: "Boutique Owner",
+    image: "/images/testimonials/emma.jpg",
+  },
+  {
+    id: 2,
+    quote:
+      "Finally, a packaging partner that understands our brand. The customization process was simple, and the final result looked amazing.",
+    name: "Sarah Chen",
+    role: "Creative Director",
+    image: "/images/testimonials/sarah.jpg",
+  },
+  {
+    id: 3,
+    quote:
+      "The quality and attention to detail are incredible. Every order has been consistent, reliable, and perfectly suited to our business.",
+    name: "Maria Santos",
+    role: "Brand Manager",
+    image: "/images/testimonials/maria.jpg",
+  },
+  {
+    id: 4,
+    quote:
+      "From custom printing to delivery, the entire experience was smooth. Our customers immediately noticed the difference.",
+    name: "Jessica Park",
+    role: "E-commerce Founder",
+    image: "/images/testimonials/jessica.jpg",
   },
 ];

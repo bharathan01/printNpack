@@ -4,7 +4,7 @@ import FeatureCard from "../ui/FeatureCard";
 
 export default function FeaturesSection() {
     return (
-        <section className="w-full px-3  pb-0 sm:px-5">
+        <section className="w-full px-3  pb-0 sm:px-5 py-20">
             <div className="mx-auto flex w-full  flex-col gap-4 md:flex-row">
                 {features.map((feature) => (
                     <FeatureCard

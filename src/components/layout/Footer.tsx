@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, Phone, MapPin, ArrowUpRight, FaceAngry } from "lucide-react";
+import { Mail, Phone, MapPin, ArrowUpRight, CrossIcon } from "lucide-react";
 import { FooterContactItem } from "../ui/FooterContactItem";
 import {
   productsColumnOne,
@@ -61,21 +61,21 @@ export default function Footer() {
             {/* Social Links */}
             <div className="mt-8 flex items-center gap-3">
               <SocialButton href="#" label="Facebook">
-                <FaceAngry size={18} />
+                <CrossIcon size={18} />
               </SocialButton>
 
               <SocialButton href="#" label="Instagram">
-                <FaceAngry size={18} />
+                <CrossIcon size={18} />
               </SocialButton>
 
               <SocialButton href="#" label="LinkedIn">
-                <FaceAngry size={18} />
+                <CrossIcon size={18} />
               </SocialButton>
             </div>
 
             {/* Brochure */}
             <Link
-              href="/brochure"
+              href="/contact-us"
               className="
                 group
                 mt-8
@@ -94,7 +94,7 @@ export default function Footer() {
                 hover:scale-[1.02]
               "
             >
-              Download Brochure
+              Get a quote
               <span
                 className="
                   flex

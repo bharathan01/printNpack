@@ -32,7 +32,7 @@ export default function CategoryCard({
           aspect-square
           w-full
           overflow-hidden
-          rounded-full
+          rounded-lg
           bg-brand-beige
           flex
           items-center

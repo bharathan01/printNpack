@@ -9,13 +9,22 @@ export default function Header() {
     <header className="w-full  bg-background">
       <div className="mx-auto flex h-[72px] w-full max-w-[1440px] items-center px-6 lg:px-10">
         <Link href="/" className="relative z-10 flex shrink-0 items-center">
-          <div className="relative h-8 w-32">
-            <Image
+          <div className="relative ">
+            {/* <Image
               src="/images/logo-placeholder.png"
               alt="LuxePack"
               fill
               className="object-contain object-left"
-            />
+            /> */}
+            <h2
+              className="
+              text-brand-green
+                // text-[34px]
+                font-bold
+              "
+            >
+              LuxePack
+            </h2>
           </div>
         </Link>
 

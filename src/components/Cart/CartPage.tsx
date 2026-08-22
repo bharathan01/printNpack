@@ -339,7 +339,7 @@ export default function CartPage() {
 
                 {/* Contact Button */}
                 <Link
-                  href="/contact"
+                  href="/contact-us"
                   className="
                     mt-3
                     flex

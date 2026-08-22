@@ -13,23 +13,23 @@ export const quickLinks = [
   },
   {
     label: "Contact Us",
-    href: "/contact",
+    href: "/contact-us",
   },
 ];
 
 export const productsColumnOne = [
-  "PVC & CPVC Pipes, Fittings & Valves",
-  "UPVC Pipes & Fittings",
-  "PP-R / PP-RCT / PEX Pipes & Fittings",
-  "HDPE Pipes & Fittings",
-  "Soundproof Pipes & Fittings",
-  "Manhole Covers, Channel Drains & Shower Drains",
+  "Custom Printed Paper Bags",
+  "Pizza & Food Packaging Boxes",
+  "Kraft Paper Bags",
+  "Printed Flat Handle Bags",
+  "Twisted Handle Paper Bags",
+  "Eco-Friendly Packaging Solutions",
 ];
 
 export const productsColumnTwo = [
-  "Water Pumps",
-  "Electrical & Solar Water Heaters",
-  "Pipe Supporting Systems",
-  "Adhesives & Lubricants",
-  "Control Valves",
+  "Custom Product Boxes",
+  "Retail & Shopping Bags",
+  "Shipping & Courier Boxes",
+  "Food & Takeaway Packaging",
+  "Custom Logo Packaging",
 ];

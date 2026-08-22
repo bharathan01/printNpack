@@ -1,5 +1,16 @@
 import { PopularProduct } from "@/types/client/page";
 
+import product_1 from "@/assets/products/bag-1.jpg"
+import product_2 from "@/assets/products/bag-2.jpg"
+import product_3 from "@/assets/products/bag-3.jpg"
+import product_4 from "@/assets/products/bag-4.jpg"
+import product_5 from "@/assets/products/bag-1.jpg"
+import product_6 from "@/assets/products/bag-1.jpg"
+import product_7 from "@/assets/products/bag-1.jpg"
+import product_8 from "@/assets/products/bag-1.jpg"
+import product_9 from "@/assets/products/bag-1.jpg"
+import product_10 from "@/assets/products/bag-1.jpg"
+
 export const popularProducts: PopularProduct[] = [
   {
     id: 1,
@@ -8,7 +19,7 @@ export const popularProducts: PopularProduct[] = [
     description:
       "Premium quality paper bags designed to elevate your brand experience.",
     price: 111,
-    image: "/images/packaging.jpg",
+    image: product_1,
     badge: "Best Seller",
     href: "/product/kraft-shipping-box",
     category: "Food Packaging",
@@ -20,9 +31,9 @@ export const popularProducts: PopularProduct[] = [
     description:
       "Durable and customizable packaging for products of every size.",
     price: 89,
-    image: "/images/packaging.jpg",
+    image: product_2,
     badge: "Popular",
-    href: "/product/premium-custom-paper-bags",
+    href: "/product/kraft-shipping-box",
     category: "Food Packaging",
   },
   {
@@ -32,8 +43,8 @@ export const popularProducts: PopularProduct[] = [
     description:
       "A refined packaging solution for luxury retail and modern brands.",
     price: 125,
-    image: "/images/packaging.jpg",
-    href: "/products/structured-shopping-bag",
+    image: product_3,
+    href: "/product/kraft-shipping-box",
     category: "Food Packaging",
   },
   {
@@ -43,9 +54,9 @@ export const popularProducts: PopularProduct[] = [
     description:
       "Designed specifically around your product and brand identity.",
     price: 149,
-    image: "/images/packaging.jpg",
+    image: product_4,
     badge: "New",
-    href: "/products/custom-product-box",
+    href: "/product/kraft-shipping-box",
     category: "Food Packaging",
   },
   {
@@ -55,8 +66,8 @@ export const popularProducts: PopularProduct[] = [
     description:
       "Elegant packaging made for memorable gifts and premium products.",
     price: 135,
-    image: "/images/packaging.jpg",
-    href: "/products/luxury-gift-box",
+    image: product_1,
+    href: "/product/kraft-shipping-box",
     category: "Food Packaging",
   },
   {
@@ -66,8 +77,8 @@ export const popularProducts: PopularProduct[] = [
     description:
       "Sustainable packaging without compromising on quality or style.",
     price: 95,
-    image: "/images/packaging.jpg",
-    href: "/products/eco-paper-packaging",
+    image: product_2,
+    href: "/product/kraft-shipping-box",
     category: "Eco-Friendly Packaging",
   },
   {
@@ -76,8 +87,8 @@ export const popularProducts: PopularProduct[] = [
     subtitle: "Shipping Collection",
     description: "Strong and stylish mailer boxes built for modern e-commerce.",
     price: 105,
-    image: "/images/packaging.jpg",
-    href: "/products/custom-mailer-box",
+    image: product_3,
+    href: "/product/kraft-shipping-box",
     category: "Eco-Friendly Packaging",
   },
   {
@@ -87,8 +98,8 @@ export const popularProducts: PopularProduct[] = [
     description:
       "High-end rigid packaging designed for a premium presentation.",
     price: 169,
-    image: "/images/packaging.jpg",
-    href: "/products/premium-rigid-box",
+    image: product_4,
+    href: "/product/kraft-shipping-box",
     category: "Retail Packaging",
   },
   {
@@ -98,8 +109,8 @@ export const popularProducts: PopularProduct[] = [
     description:
       "High-end rigid packaging designed for a premium presentation.",
     price: 169,
-    image: "/images/packaging.jpg",
-    href: "/products/premium-rigid-box",
+    image: product_1,
+    href: "/product/kraft-shipping-box",
     category: "Retail Packaging",
   },
   {
@@ -109,8 +120,8 @@ export const popularProducts: PopularProduct[] = [
     description:
       "High-end rigid packaging designed for a premium presentation.",
     price: 169,
-    image: "/images/packaging.jpg",
-    href: "/products/premium-rigid-box",
+    image: product_10,
+    href: "/product/kraft-shipping-box",
     category: "Retail Packaging",
   },
 ];

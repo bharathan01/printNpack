@@ -18,12 +18,17 @@ import {
 import { useState } from "react";
 import { ProductDetailsProps } from "@/types/client/page";
 import { useRouter } from "next/navigation";
+import DesignChoiceModal, {
+  DesignType,
+  PurchaseFlow,
+} from "@/components/productDetails/DesignChoiceModal";
 
 export default function ProductDetailsSection({
   product,
 }: ProductDetailsProps) {
   const [activeImage, setActiveImage] = useState(0);
   const [quantity, setQuantity] = useState(1);
+  const [purchaseFlow, setPurchaseFlow] = useState<PurchaseFlow | null>(null);
   const router = useRouter();
   const unit = product.unit || "piece";
 
@@ -37,6 +42,20 @@ export default function ProductDetailsSection({
     setActiveImage((current) =>
       current === 0 ? product.images.length - 1 : current - 1,
     );
+  };
+
+  const continuePurchase = (designType: DesignType, customImages: File[]) => {
+    if (!purchaseFlow) return;
+
+    const basePath = purchaseFlow === "cart" ? "/cart" : "/checkout";
+    const params = new URLSearchParams({ design: designType });
+
+    if (designType === "custom") {
+      params.set("designFiles", String(customImages.length));
+    }
+
+    router.push(`${basePath}/${product.slug}?${params.toString()}`);
+    setPurchaseFlow(null);
   };
 
   return (
@@ -341,15 +360,16 @@ export default function ProductDetailsSection({
                 hover:bg-brand-green
                 hover:text-brand-white
               "
-              onClick={() => router.push(`/cart/${product.slug}`)}
+              onClick={() => setPurchaseFlow("cart")}
             >
               <ShoppingCart size={16} />
               Add to Cart
             </button>
 
             {/* Buy Now */}
-            <Link
-              href={`/checkout/${product.slug}`}
+            <button
+              type="button"
+              onClick={() => setPurchaseFlow("checkout")}
               className="
       flex
       h-11
@@ -370,11 +390,11 @@ export default function ProductDetailsSection({
             >
               <ShoppingBag size={16} />
               Buy Now
-            </Link>
+            </button>
 
             {/* Get a Quote */}
             <Link
-              href="/contact"
+              href="/contact-us"
               className="
       flex
       h-11
@@ -590,6 +610,13 @@ export default function ProductDetailsSection({
         </div>
         {/* Bottom Product Information */}
       </div>
+
+      <DesignChoiceModal
+        isOpen={purchaseFlow !== null}
+        flow={purchaseFlow}
+        onClose={() => setPurchaseFlow(null)}
+        onConfirm={continuePurchase}
+      />
     </section>
   );
 }

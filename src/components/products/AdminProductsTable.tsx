@@ -1,19 +1,28 @@
 "use client";
 
 import Image from "next/image";
-import { Search, Eye, Pencil, Trash2 } from "lucide-react";
+import Link from "next/link";
+import { Search, Eye, Pencil, Trash2, Plus } from "lucide-react";
 import { useMemo, useState } from "react";
 import { productStatusConfig } from "@/config/admin-products";
 import { adminProducts } from "@/constants/data/admin-products";
 import type { AdminProduct } from "@/types/admin-products";
 import ConfirmationModal from "@/components/common/ConfirmationModal";
+import Pagination from "@/components/ui/Pagination";
 
 type SortOption = "name" | "stock" | "price";
+const OVERVIEW_LIMIT = 5;
+const PER_PAGE = 6;
 
-export default function AdminProductsTable() {
+interface AdminProductsTableProps {
+  showAll?: boolean;
+}
+
+export default function AdminProductsTable({ showAll = false }: AdminProductsTableProps) {
   const [search, setSearch] = useState("");
   const [sortBy, setSortBy] = useState<SortOption>("name");
   const [products, setProducts] = useState<AdminProduct[]>(adminProducts);
+  const [page, setPage] = useState(1);
   const visibleProducts = useMemo(
     () =>
       products
@@ -35,6 +44,11 @@ export default function AdminProductsTable() {
 
   const [isDeleteModalOpen, setIsDeleteModalOpen] = useState(false);
   const [productToDelete, setProductToDelete] = useState<{ id: string; name: string } | null>(null);
+  const totalPages = Math.max(1, Math.ceil(visibleProducts.length / PER_PAGE));
+  const currentPage = Math.min(page, totalPages);
+  const displayedProducts = showAll
+    ? visibleProducts.slice((currentPage - 1) * PER_PAGE, currentPage * PER_PAGE)
+    : visibleProducts.slice(0, OVERVIEW_LIMIT);
 
   const toggleProductStatus = (id: string) => {
     setProducts((currentProducts) =>
@@ -67,11 +81,9 @@ export default function AdminProductsTable() {
       <div className="flex flex-col gap-4 p-5 sm:p-6 lg:flex-row lg:items-center lg:justify-between">
         <div>
           <h2 className="text-lg font-semibold text-brand-green">Products</h2>
-          <p className="mt-1 text-sm text-brand-muted-green">
-            Manage product inventory and availability.
-          </p>
+          <p className="mt-1 text-sm text-brand-muted-green">{showAll ? `Showing ${visibleProducts.length} products` : "Manage product inventory and availability."}</p>
         </div>
-        <div className="flex flex-col gap-2 sm:flex-row">
+        <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:justify-end">
           <label className="relative">
             <Search
               aria-hidden="true"
@@ -80,7 +92,7 @@ export default function AdminProductsTable() {
             <input
               aria-label="Search products"
               className="w-full rounded-lg border border-brand-border/50 bg-brand-white py-2 pl-9 pr-3 text-sm text-brand-green outline-none placeholder:text-brand-muted-green focus:border-brand-green sm:w-60"
-              onChange={(event) => setSearch(event.target.value)}
+              onChange={(event) => { setSearch(event.target.value); setPage(1); }}
               placeholder="Search products"
               value={search}
             />
@@ -88,13 +100,18 @@ export default function AdminProductsTable() {
           <select
             aria-label="Sort products"
             className="rounded-lg border border-brand-border/50 bg-brand-white px-3 py-2 text-sm text-brand-green outline-none focus:border-brand-green"
-            onChange={(event) => setSortBy(event.target.value as SortOption)}
+            onChange={(event) => { setSortBy(event.target.value as SortOption); setPage(1); }}
             value={sortBy}
           >
             <option value="name">Sort: Name</option>
             <option value="stock">Sort: Stock</option>
             <option value="price">Sort: Price</option>
           </select>
+          {showAll ? (
+            <Link className="inline-flex items-center justify-center gap-2 rounded-lg bg-brand-green px-4 py-2 text-sm font-semibold text-brand-white hover:bg-brand-green/90" href="/admin/products/new"><Plus className="size-4" />Add New Product</Link>
+          ) : (
+            <Link className="inline-flex items-center justify-center rounded-lg border border-brand-green px-3 py-2 text-sm font-semibold text-brand-green hover:bg-brand-green hover:text-brand-white" href="/admin/products/all">View all</Link>
+          )}
         </div>
       </div>
       <div className="overflow-x-auto">
@@ -111,7 +128,7 @@ export default function AdminProductsTable() {
             </tr>
           </thead>
           <tbody className="divide-y divide-brand-border/20">
-            {visibleProducts.map((product) => (
+            {displayedProducts.map((product) => (
               <tr className="text-brand-green" key={product.id}>
                 <td className="whitespace-nowrap px-5 py-4 font-semibold sm:px-6">
                   {product.id}
@@ -125,7 +142,7 @@ export default function AdminProductsTable() {
                       src={product.image}
                       width={40}
                     />
-                    <span className="font-medium">{product.name}</span>
+                    <Link className="font-medium hover:underline" href={`/admin/products/${encodeURIComponent(product.id)}`}>{product.name}</Link>
                   </div>
                 </td>
                 <td className="px-5 py-4">{product.stock}</td>
@@ -156,20 +173,12 @@ export default function AdminProductsTable() {
                 </td>
                 <td className="px-5 py-4 sm:px-6">
                   <div className="flex items-center gap-1.5">
-                    <button
-                      className="p-1.5 text-brand-muted-green hover:text-brand-green hover:bg-brand-beige/40 rounded transition-colors"
-                      title="View"
-                      type="button"
-                    >
+                    <Link className="rounded p-1.5 text-brand-muted-green transition-colors hover:bg-brand-beige/40 hover:text-brand-green" href={`/admin/products/${encodeURIComponent(product.id)}`} title="View">
                       <Eye className="size-4.5" />
-                    </button>
-                    <button
-                      className="p-1.5 text-brand-muted-green hover:text-brand-green hover:bg-brand-beige/40 rounded transition-colors"
-                      title="Edit"
-                      type="button"
-                    >
+                    </Link>
+                    <Link className="rounded p-1.5 text-brand-muted-green transition-colors hover:bg-brand-beige/40 hover:text-brand-green" href={`/admin/products/${encodeURIComponent(product.id)}/edit`} title="Edit">
                       <Pencil className="size-4.5" />
-                    </button>
+                    </Link>
                     <button
                       className="p-1.5 text-red-600 hover:text-red-700 hover:bg-red-50/50 rounded transition-colors"
                       onClick={() => handleDeleteClick(product.id, product.name)}
@@ -190,6 +199,7 @@ export default function AdminProductsTable() {
           No products match your search.
         </p>
       )}
+      {showAll && visibleProducts.length > 0 && <Pagination page={currentPage} pages={totalPages} setPage={setPage} />}
       <ConfirmationModal
         isOpen={isDeleteModalOpen}
         onClose={() => {
