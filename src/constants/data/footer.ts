@@ -18,18 +18,18 @@ export const quickLinks = [
 ];
 
 export const productsColumnOne = [
-  "Custom Printed Paper Bags",
-  "Pizza & Food Packaging Boxes",
-  "Kraft Paper Bags",
-  "Printed Flat Handle Bags",
-  "Twisted Handle Paper Bags",
-  "Eco-Friendly Packaging Solutions",
+  "Industrial Power Cables",
+  "Modular Switches & Sockets",
+  "Circuit Breakers & MCBs",
+  "LED Panels & Commercial Lighting",
+  "Distribution Boards & Enclosures",
+  "Energy-Efficient Smart Relays",
 ];
 
 export const productsColumnTwo = [
-  "Custom Product Boxes",
-  "Retail & Shopping Bags",
-  "Shipping & Courier Boxes",
-  "Food & Takeaway Packaging",
-  "Custom Logo Packaging",
+  "Heavy-Duty Conduit & Fittings",
+  "Digital Multimeters & Testers",
+  "Surge Protectors & Extension Hubs",
+  "Industrial Control Panels",
+  "Emergency Backup Power Systems",
 ];

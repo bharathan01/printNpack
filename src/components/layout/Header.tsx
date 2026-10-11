@@ -27,7 +27,7 @@ export default function Header() {
         <Link href="/" className="relative z-10 flex shrink-0 items-center">
           <div className="relative">
             <h2 className="text-brand-green font-bold text-xl md:text-2xl">
-              LuxePack
+              Brand Name
             </h2>
           </div>
         </Link>
@@ -165,7 +165,7 @@ export default function Header() {
             onClick={() => setIsOpen(false)}
             className="relative z-10 flex shrink-0 items-center"
           >
-            <h2 className="text-brand-green font-bold text-xl">LuxePack</h2>
+            <h2 className="text-brand-green font-bold text-xl">VoltCraft</h2>
           </Link>
           <button
             onClick={() => setIsOpen(false)}

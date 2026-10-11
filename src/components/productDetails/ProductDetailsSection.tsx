@@ -44,18 +44,11 @@ export default function ProductDetailsSection({
     );
   };
 
-  const continuePurchase = (designType: DesignType, customImages: File[]) => {
-    if (!purchaseFlow) return;
+  const continuePurchase = (designType: String) => {
+    
 
-    const basePath = purchaseFlow === "cart" ? "/cart" : "/checkout";
-    const params = new URLSearchParams({ design: designType });
-
-    if (designType === "custom") {
-      params.set("designFiles", String(customImages.length));
-    }
-
-    router.push(`${basePath}/${product.slug}?${params.toString()}`);
-    setPurchaseFlow(null);
+  const basePath = designType === "cart" ? `/cart` : `/checkout/${product.slug}`;
+    router.push(`${basePath}`);
   };
 
   return (
@@ -182,10 +175,9 @@ export default function ProductDetailsSection({
                     border-2
                     transition-all
 
-                    ${
-                      activeImage === index
-                        ? "border-brand-green"
-                        : "border-transparent opacity-70 hover:opacity-100"
+                    ${activeImage === index
+                      ? "border-brand-green"
+                      : "border-transparent opacity-70 hover:opacity-100"
                     }
                   `}
                 >
@@ -360,7 +352,7 @@ export default function ProductDetailsSection({
                 hover:bg-brand-green
                 hover:text-brand-white
               "
-              onClick={() => setPurchaseFlow("cart")}
+              onClick={() => continuePurchase("cart")}
             >
               <ShoppingCart size={16} />
               Add to Cart
@@ -369,7 +361,7 @@ export default function ProductDetailsSection({
             {/* Buy Now */}
             <button
               type="button"
-              onClick={() => setPurchaseFlow("checkout")}
+              onClick={() => continuePurchase("checkout")}
               className="
       flex
       h-11

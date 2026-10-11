@@ -44,7 +44,7 @@ export default function Footer() {
                 text-brand-beige
               "
             >
-              LuxePack
+              VoltCraft
             </Link>
 
             <p
@@ -55,7 +55,7 @@ export default function Footer() {
                 text-brand-white-muted
               "
             >
-              Premium packaging solutions designed to elevate your brand.
+              Premium electrical supplies and equipment engineered for performance and safety.
             </p>
 
             {/* Social Links */}
@@ -120,7 +120,7 @@ export default function Footer() {
           <div className="space-y-7">
             <FooterContactItem
               icon={<Mail size={19} />}
-              text="enquiry@luxepack.com"
+              text="enquiry@voltcraft.com"
             />
 
             <FooterContactItem
@@ -221,7 +221,7 @@ export default function Footer() {
             sm:text-left
           "
         >
-          © {new Date().getFullYear()} LuxePack. All rights reserved.
+          © {new Date().getFullYear()} VoltCraft. All rights reserved.
         </div>
       </div>
     </footer>

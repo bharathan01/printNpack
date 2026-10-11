@@ -1,127 +1,127 @@
 import { PopularProduct } from "@/types/client/page";
 
-import product_1 from "@/assets/products/bag-1.jpg"
-import product_2 from "@/assets/products/bag-2.jpg"
-import product_3 from "@/assets/products/bag-3.jpg"
-import product_4 from "@/assets/products/bag-4.jpg"
+import product_1 from "@/assets/products/7kt_meter_cat_image.webp"
+import product_2 from "@/assets/products/ac_vfd_drive_cat_image.webp"
+import product_3 from "@/assets/products/switches_and_sockets_cat_image.webp"
+import product_4 from "@/assets/products/accl_cat_image.webp"
 import product_5 from "@/assets/products/bag-1.jpg"
 import product_6 from "@/assets/products/bag-1.jpg"
 import product_7 from "@/assets/products/bag-1.jpg"
 import product_8 from "@/assets/products/bag-1.jpg"
 import product_9 from "@/assets/products/bag-1.jpg"
-import product_10 from "@/assets/products/bag-1.jpg"
+import product_10 from "@/assets/products/mpcb__cat_image.webp"
 
 export const popularProducts: PopularProduct[] = [
   {
     id: 1,
-    name: "Premium Paper Bag",
-    subtitle: "Luxury Packaging",
+    name: "Pure Copper Cable 2.5mm²",
+    subtitle: "Heavy-Duty 100m Roll",
     description:
-      "Premium quality paper bags designed to elevate your brand experience.",
-    price: 111,
+      "Dual-layer PVC insulated electrolytic copper wire for residential and commercial circuits.",
+    price: 68,
     image: product_1,
     badge: "Best Seller",
-    href: "/product/kraft-shipping-box",
-    category: "Food Packaging",
+    href: "/product/copper-cable",
+    category: "Wiring & Cables",
   },
   {
     id: 2,
-    name: "Custom Kraft Box",
-    subtitle: "Industrial Series",
+    name: "Modular 2-Gang Switch Plate",
+    subtitle: "Modern Series",
     description:
-      "Durable and customizable packaging for products of every size.",
-    price: 89,
+      "Flame-retardant polycarbonate plate with solid brass contacts and surge safety.",
+    price: 14,
     image: product_2,
     badge: "Popular",
-    href: "/product/kraft-shipping-box",
-    category: "Food Packaging",
+    href: "/product/copper-cable",
+    category: "Switches & Sockets",
   },
   {
     id: 3,
-    name: "Structured Shopping Bag",
-    subtitle: "Premium Collection",
+    name: "Miniature Circuit Breaker 32A",
+    subtitle: "Dual Pole Series",
     description:
-      "A refined packaging solution for luxury retail and modern brands.",
-    price: 125,
+      "10kA high breaking capacity MCB with thermal-magnetic overcurrent protection.",
+    price: 18,
     image: product_3,
-    href: "/product/kraft-shipping-box",
-    category: "Food Packaging",
+    href: "/product/copper-cable",
+    category: "Circuit Protection",
   },
   {
     id: 4,
-    name: "Custom Product Box",
-    subtitle: "Signature Series",
+    name: "Commercial LED Floodlight 100W",
+    subtitle: "IP66 High Output",
     description:
-      "Designed specifically around your product and brand identity.",
-    price: 149,
+      "Die-cast aluminum luminaire with high lumen efficiency for outdoor job sites.",
+    price: 52,
     image: product_4,
     badge: "New",
-    href: "/product/kraft-shipping-box",
-    category: "Food Packaging",
+    href: "/product/copper-cable",
+    category: "Lighting & Luminaires",
   },
   {
     id: 5,
-    name: "Luxury Gift Box",
-    subtitle: "Gift Collection",
+    name: "Digital Auto-Ranging Multimeter",
+    subtitle: "Pro Diagnostics",
     description:
-      "Elegant packaging made for memorable gifts and premium products.",
-    price: 135,
+      "True RMS CAT III 1000V handheld testing instrument for electricians and technicians.",
+    price: 79,
     image: product_1,
-    href: "/product/kraft-shipping-box",
-    category: "Food Packaging",
+    href: "/product/copper-cable",
+    category: "Tools & Testers",
   },
   {
     id: 6,
-    name: "Eco Paper Packaging",
-    subtitle: "Eco Collection",
+    name: "8-Way Weatherproof Distribution Box",
+    subtitle: "Enclosure Series",
     description:
-      "Sustainable packaging without compromising on quality or style.",
-    price: 95,
+      "IP65 surface-mounted din-rail breaker enclosure with earth and neutral terminal bars.",
+    price: 38,
     image: product_2,
-    href: "/product/kraft-shipping-box",
-    category: "Eco-Friendly Packaging",
+    href: "/product/copper-cable",
+    category: "Circuit Protection",
   },
   {
     id: 7,
-    name: "Custom Mailer Box",
-    subtitle: "Shipping Collection",
-    description: "Strong and stylish mailer boxes built for modern e-commerce.",
-    price: 105,
+    name: "Armored SWA Cable 4-Core",
+    subtitle: "Underground Power",
+    description: "Steel wire armored cable engineered for harsh direct-burial environments.",
+    price: 145,
     image: product_3,
-    href: "/product/kraft-shipping-box",
-    category: "Eco-Friendly Packaging",
+    href: "/product/copper-cable",
+    category: "Wiring & Cables",
   },
   {
     id: 8,
-    name: "Premium Rigid Box",
-    subtitle: "Luxury Series",
+    name: "Smart Wi-Fi Touch Wall Dimmer",
+    subtitle: "Smart Automation",
     description:
-      "High-end rigid packaging designed for a premium presentation.",
-    price: 169,
+      "Sleek glass touch panel supporting app scheduling, voice control, and LED dimming.",
+    price: 29,
     image: product_4,
-    href: "/product/kraft-shipping-box",
-    category: "Retail Packaging",
+    href: "/product/copper-cable",
+    category: "Switches & Sockets",
   },
   {
     id: 9,
-    name: "Premium Rigid Box",
-    subtitle: "Luxury Series",
+    name: "18W Ultra-Slim LED Downlight",
+    subtitle: "Architectural Range",
     description:
-      "High-end rigid packaging designed for a premium presentation.",
-    price: 169,
+      "Low-profile anti-glare recessed ceiling fixture with selectable color temperature.",
+    price: 16,
     image: product_1,
-    href: "/product/kraft-shipping-box",
-    category: "Retail Packaging",
+    href: "/product/copper-cable",
+    category: "Lighting & Luminaires",
   },
   {
     id: 10,
-    name: "Premium Rigid Box",
-    subtitle: "Luxury Series",
+    name: "1000V VDE Insulated Tool Set",
+    subtitle: "Electrician Safety",
     description:
-      "High-end rigid packaging designed for a premium presentation.",
-    price: 169,
+      "Certified high-voltage ergonomic screwdrivers and pliers for live electrical work.",
+    price: 64,
     image: product_10,
-    href: "/product/kraft-shipping-box",
-    category: "Retail Packaging",
+    href: "/product/copper-cable",
+    category: "Tools & Testers",
   },
 ];

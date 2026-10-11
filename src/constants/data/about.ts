@@ -1,27 +1,23 @@
-import { BadgeCheck, PackageCheck, Palette, Truck } from "lucide-react";
 
 export const features = [
   {
-    title: "Quality You Can Trust",
+    title: "Quality Electrical Products",
     description:
-      "Reliable packaging materials designed to protect your products.",
-    icon: BadgeCheck,
+      "Explore a wide range of electrical products from trusted brands, selected for reliability, durability, and everyday performance.",
   },
   {
-    title: "Custom Packaging Solutions",
+    title: "Wide Product Selection",
     description:
-      "Packaging options tailored to your brand, product, and business needs.",
-    icon: Palette,
+      "Find wires, cables, switches, sockets, LED lights, circuit breakers, and essential electrical accessories in one place.",
   },
   {
-    title: "Wide Range of Products",
+    title: "Reliable Safety Solutions",
     description:
-      "From retail and food packaging to shipping and custom solutions.",
-    icon: PackageCheck,
+      "Choose suitable electrical protection products and accessories designed to support safer electrical installations.",
   },
   {
-    title: "Reliable Supply & Support",
-    description: "Consistent product availability and support for every order.",
-    icon: Truck,
+    title: "Solutions for Every Project",
+    description:
+      "Whether you're upgrading your home, setting up an office, or managing a commercial project, find products to suit your requirements.",
   },
 ];

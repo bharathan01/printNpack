@@ -6,39 +6,41 @@ const efficiencyStats = [
     icon: BadgeCheck,
     value: "99",
     suffix: "%",
-    title: "Data Accuracy",
-    description: "Reduce errors and improve order accuracy.",
+    title: "Safety Compliance",
+    description: "Fully tested and compliant with international safety codes.",
+    featured: true,
   },
   {
     id: 2,
     icon: ClipboardCheck,
-    value: "40",
+    value: "100",
     suffix: "%",
-    title: "Less Manual Work",
-    description: "Simplify repetitive tasks and save valuable time.",
+    title: "Pure Copper",
+    description: "High-grade electrolytic copper ensuring optimal conductivity.",
   },
   {
     id: 3,
     icon: Sparkles,
-    value: "80",
-    suffix: "%",
-    title: "Faster Ordering",
-    description: "Manage orders quickly and efficiently.",
+    value: "24",
+    suffix: "/7",
+    title: "Expert Support",
+    description: "Technical assistance for load calculations and specifications.",
     featured: true,
+  },
+  {
+    id: 4,
+    icon: Sparkles,
+    value: "50",
+    suffix: "k+",
+    title: "Units Dispatched",
+    description: "Trusted by contractors, builders, and licensed electricians.",
   },
 ];
 
 export default function EfficiencySection() {
   return (
-    <section className="overflow-hidden bg-brand-white py-16 sm:py-20 lg:py-24">
+    <section className="overflow-hidden bg-brand-white py-16 sm:py-20 lg:py-14">
       <div className="w-full px-4 sm:px-6 lg:px-8">
-        {/* Top labels */}
-        <div className="flex items-center justify-between text-[11px] font-medium text-brand-muted-green">
-          <span className="hidden sm:block">Efficiency</span>
-
-          <span>02</span>
-        </div>
-
         {/* Heading */}
         <div className="mt-6 grid gap-6 lg:grid-cols-[1.1fr_1fr] lg:items-start">
           <h2
@@ -52,29 +54,27 @@ export default function EfficiencySection() {
               lg:text-[56px]
             "
           >
-            Packaging Made
+            Power Supply Made
             <br />
-            Simple & Efficient
+            Simple & Reliable
           </h2>
 
           <p
-            className="
-              max-w-[500px]
-              text-[14px]
-              leading-relaxed
-              text-brand-muted-green
-              sm:text-[16px]
+            className=" 
+              text-right 
+              body-xl 
+              text-foreground
               lg:pt-3
             "
           >
-            Save time by simplifying your packaging process. Browse products,
-            customize your order, and manage everything in one seamless
-            experience.
+            Simplify your electrical equipment procurement. Source verified components,
+            configure bulk orders, and keep all your installation projects moving
+            without delay.
           </p>
         </div>
 
         {/* Stats */}
-        <div className="mt-12 grid gap-4 md:grid-cols-3 lg:gap-5">
+        <div className="mt-12 grid gap-4 md:grid-cols-4 lg:gap-5">
           {efficiencyStats.map((item) => {
             const Icon = item.icon;
 
@@ -101,6 +101,8 @@ export default function EfficiencySection() {
                   ${item.id === 2 ? "rounded-tl-[28px] rounded-br-[50px]" : ""}
 
                   ${item.id === 3 ? "rounded-tl-[28px] rounded-br-[50px]" : ""}
+
+                  ${item.id === 4 ? "rounded-tl-[28px] rounded-br-[50px]" : ""}
                 `}
               >
                 {/* Icon */}

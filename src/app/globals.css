@@ -196,6 +196,24 @@
     animation-play-state: paused;
 }
 
+@keyframes marquee-reverse {
+    from {
+        transform: translateX(-50%);
+    }
+
+    to {
+        transform: translateX(0%);
+    }
+}
+
+.animate-marquee-reverse {
+    animation: marquee-reverse 35s linear infinite;
+}
+
+.animate-marquee-reverse:hover {
+    animation-play-state: paused;
+}
+
 /* Keep conversion-funnel labels and progress fills inside their cards. */
 .mt-4.space-y-3 > div > div.flex {
     flex-wrap: wrap;

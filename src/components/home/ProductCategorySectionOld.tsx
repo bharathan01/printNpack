@@ -22,13 +22,13 @@ export default function ProductCategorySectionOld() {
         {/* Header */}
         <div className="mb-16 flex items-end justify-between">
           <div>
-            <h2 className="heading-1 text-foreground">Our Product Range</h2>
+            <h2 className="heading-1 text-foreground">Our Electrical Range</h2>
           </div>
 
           <p className="hidden  text-right body-xl text-foreground sm:block">
-            Unlock the secret to brand radiance with our handpicked selection
+            Power your projects with our handpicked selection of certified
             <br />
-            of premium packaging architectures.
+            electrical components and power distribution solutions.
           </p>
         </div>
 

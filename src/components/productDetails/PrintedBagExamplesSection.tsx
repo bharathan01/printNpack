@@ -8,11 +8,11 @@ export default function PrintedBagExamplesSection() {
         {/* Section heading */}
         <div className="mb-8">
           <h2 className="text-[28px] font-bold leading-tight text-brand-green-dark sm:text-[36px]">
-            Printed flat handle bag examples
+            Field Installations & Equipment Gallery
           </h2>
 
           <p className="mt-2 body-lg text-brand-muted-green">
-            Custom logo printing on kraft and white flat handle paper bags.
+            Certified electrical components in real-world commercial, industrial, and residential projects.
           </p>
         </div>
 

@@ -4,8 +4,6 @@ import { testimonials } from "@/constants/data/home";
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import { useState } from "react";
 
-
-
 export default function TestimonialsSection() {
   const [startIndex, setStartIndex] = useState(0);
 
@@ -25,29 +23,10 @@ export default function TestimonialsSection() {
   };
 
   return (
-    <section className="overflow-hidden bg-brand-beige/30 py-16 sm:py-20 lg:py-24">
+    <section className="overflow-hidden bg-brand-beige/30 py-16 sm:py-20 lg:py-16">
       <div className="w-full px-4 sm:px-6 lg:px-8">
         {/* Heading */}
-        <div className="mx-auto max-w-2xl text-center">
-          <div
-            className="
-              inline-flex
-              items-center
-              gap-2
-              rounded-full
-              bg-brand-beige-dark/60
-              px-4
-              py-2
-              text-[10px]
-              font-semibold
-              uppercase
-              tracking-[0.16em]
-              text-brand-green-dark
-            "
-          >
-            Testimonials
-          </div>
-
+        <div className="mx-auto  ">
           <h2
             className="
               mt-5
@@ -55,7 +34,7 @@ export default function TestimonialsSection() {
               font-semibold
               leading-tight
               text-brand-green-dark
-              sm:text-[42px]
+              sm:text-[42px]  
               lg:text-[48px]
             "
           >
@@ -65,16 +44,12 @@ export default function TestimonialsSection() {
           <p
             className="
               mx-auto
-              mt-3
-              max-w-xl
-              text-[14px]
-              leading-relaxed
-              text-brand-muted-green
-              sm:text-[16px]
-            "
+              body-xl 
+              text-foreground
+              lg:pt-3"
           >
-            Hear from businesses that trust us to deliver quality packaging
-            solutions for their products and brands.
+            Hear from contractors, electricians, and engineers who trust us to
+            deliver certified electrical supplies for their projects.
           </p>
         </div>
 

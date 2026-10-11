@@ -17,7 +17,7 @@ export default function ProductListSection() {
             </p>
 
             <h2 className="mt-2 heading-2 text-brand-green-dark">
-              Popular Packaging Solutions
+              Popular Electrical Supplies
             </h2>
           </div>
 

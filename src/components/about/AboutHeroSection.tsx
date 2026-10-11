@@ -62,16 +62,14 @@ export default function AboutHeroSection() {
                 className="
                   mt-4
                   max-w-xl
-                  text-[15px]
-                  leading-relaxed
+                 
                   text-brand-white/80
-                  sm:text-[17px]
+                  body-xl 
                 "
               >
                 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Alias
                 in fugiat velit quisquam rem, qui asperiores non modi quibusdam
-                deleniti at earum possimus provident laudantium nemo aliquid
-                laboriosam quia soluta similique facilis dignissimos nulla
+                deleniti at earum possimus provident
               </p>
             </div>
           </div>

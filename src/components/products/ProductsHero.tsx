@@ -20,7 +20,7 @@ export default function ProductsHero() {
         {/* Background Image */}
         <Image
           src={productsHero}
-          alt="Premium packaging products"
+          alt="Premium electrical supplies and equipment"
           fill
           priority
           className="object-cover object-center"
@@ -60,7 +60,7 @@ export default function ProductsHero() {
                 text-brand-green
               "
             >
-              Explore Our Collection
+              Explore Our Electrical Catalog
             </p>
           </div>
 
@@ -78,7 +78,7 @@ export default function ProductsHero() {
               lg:text-[72px]
             "
           >
-            Packaging Made for Your Brand.
+            Electrical Supplies Built for Performance.
           </h1>
 
           {/* Description */}
@@ -91,8 +91,8 @@ export default function ProductsHero() {
               sm:text-[18px]
             "
           >
-            Discover premium packaging solutions designed to protect, present,
-            and elevate every product you create.
+            Discover certified wiring, modular switches, heavy-duty circuit breakers,
+            and luminaires engineered for residential, commercial, and industrial installations.
           </p>
         </div>
       </div>

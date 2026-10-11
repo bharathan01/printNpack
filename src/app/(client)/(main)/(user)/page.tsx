@@ -10,19 +10,21 @@ import MaterialShowcaseSection from "@/components/home/MaterialExplainSection";
 import HowItWorksSection from "@/components/home/HowItWorksSection";
 import TestimonialsSection from "@/components/home/TestimonialsSection";
 import EfficiencySection from "@/components/home/EfficiencySection";
+import TrustedBySection from "@/components/home/TrustedBySection";
 
 export default function Home() {
   return (
     <>
       <HeroSection />
+      <FeaturesSection />
       <HowItWorksSection />
-      {/* <FeaturesSection /> */}
       <ProductCategorySection />
       <MostPopularSection />
       <ProductListSection />
       <ProductCategorySectionOld />
       {/* <MaterialShowcaseSection /> */}
       <EfficiencySection />
+      <TrustedBySection />
       <TestimonialsSection />
       <ReadyToStartSection />
       <FAQSection />

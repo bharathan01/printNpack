@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import { Feature } from "@/types/client/page";
 
@@ -10,42 +11,28 @@ export default function FeatureCard({
 }: FeatureCardProps) {
     return (
         <div
-            className="group relative
-                min-h-[175px]
-                flex-1
+            className="
+                group relative
+                min-w-0 flex-1
+                aspect-[2.05/1]
                 overflow-hidden
-                rounded-[14px]
-                bg-brand-beige
+                rounded-[22px]
+                bg-neutral-100
             "
         >
-            {/* Content */}
-            <div className="relative z-10 flex h-full min-h-[175px] flex-col  justify-between p-5">
-                <div className="max-w-[55%]">
-                    <h3 className="body-md-medium leading-[1.35] text-foreground">
-                        {feature.title}
-                    </h3>
-
-                    <p className="mt-2 body-sm text-brand-muted-green">
-                        {feature.description}
-                    </p>
-                </div>
-            </div>
-
-            {/* Image */}
-            <div className="absolute inset-y-0 right-0 w-[50%]">
-                <Image
-                    src={feature.image}
-                    alt={feature.title}
-                    fill
-                    className="
-                        object-contain
-                        object-right-bottom
-                        transition-transform
-                        duration-500
-                        group-hover:scale-105
-                    "
-                />
-            </div>
+            <Image
+                src={feature.image}
+                alt={feature.title}
+                fill
+                priority={false}
+                className="
+                    object-fit
+                    transition-transform
+                    duration-500
+                    ease-out
+                    group-hover:scale-[1.03]
+                "
+            />
         </div>
     );
 }

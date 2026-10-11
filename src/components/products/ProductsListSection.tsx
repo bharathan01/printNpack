@@ -8,7 +8,7 @@ import MostPopularCard from "../ui/MostPopularCard";
 
 export default function ProductsListSection() {
   const [search, setSearch] = useState("");
-  const [activeCategory, setActiveCategory] = useState("All Packaging");
+  const [activeCategory, setActiveCategory] = useState("All Electrical");
 
   const filteredProducts = useMemo(() => {
     return popularProducts.filter((product) => {
@@ -20,7 +20,7 @@ export default function ProductsListSection() {
         product.description.toLowerCase().includes(searchValue);
 
       const matchesCategory =
-        activeCategory === "All Packaging" ||
+        activeCategory === "All Electrical" ||
         product.category === activeCategory;
 
       return matchesSearch && matchesCategory;

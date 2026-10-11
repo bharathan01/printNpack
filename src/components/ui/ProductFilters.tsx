@@ -13,7 +13,7 @@ export default function ProductFilters({
   onSearch,
   onCategoryChange,
 }: ProductFiltersProps) {
-  const [activeCategory, setActiveCategory] = useState("All Packaging");
+  const [activeCategory, setActiveCategory] = useState("All Electrical");
 
   const [search, setSearch] = useState("");
 

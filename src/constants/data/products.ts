@@ -8,10 +8,10 @@ import {
   Headphones,
 } from "lucide-react";
 
-import bag1 from "@/assets/products/bag-1.jpg";
-import bag2 from "@/assets/products/bag-2.jpg";
-import bag3 from "@/assets/products/bag-3.jpg";
-import bag4 from "@/assets/products/bag-4.jpg";
+import bag1 from "@/assets/products/wires_and_cables_cat_image.webp";
+import bag2 from "@/assets/products/copper_2.png";
+import bag3 from "@/assets/products/copper_3.png";
+import bag4 from "@/assets/products/copper_1.png";
 import { CartItem } from "@/types/client/page";
 
 export const services = [
@@ -42,128 +42,104 @@ export const services = [
 ];
 
 export const categories = [
-  "All Packaging",
-  "Food Packaging",
-  "Retail Packaging",
-  "Eco-Friendly Packaging",
-  "Shipping",
-  "Hospitality Products",
+  "All Electrical",
+  "Wiring & Cables",
+  "Switches & Sockets",
+  "Circuit Protection",
+  "Lighting & Luminaires",
+  "Tools & Testers",
 ];
 
 export const products = [
   {
     id: 1,
-
-    slug: "premium-custom-paper-bags",
-
-    name: "Premium Custom Paper Bags",
-
-    subtitle:
-      "High-quality customizable paper bags for retail and premium packaging.",
-
+    slug: "copper-cable",
+    name: "Pure Copper Cable 2.5mm²",
+    subtitle: "Heavy-duty 100m roll with flame-retardant dual PVC insulation.",
     description:
-      "Designed for businesses looking for durable and premium packaging. Available in multiple sizes, materials and custom printing options.",
-
-    price: 0.85,
-
-    unit: "piece",
-
-    moq: 500,
-
-    category: "Retail Packaging",
-
+      "Engineered for residential and commercial power circuits. Manufactured from 99.9% oxygen-free electrolytic copper for maximum conductivity and minimal resistance.",
+    price: 68.50,
+    unit: "roll",
+    moq: 1,
+    category: "Wiring & Cables",
     images: [bag1, bag2, bag3, bag4],
   },
-
   {
     id: 2,
-
-    slug: "kraft-shipping-box",
-
-    name: "Kraft Shipping Box",
-
-    subtitle: "Strong and sustainable packaging for shipping and logistics.",
-
+    slug: "copper-cable",
+    name: "Heavy-Duty Electrical Junction & Enclosure Box",
+    subtitle: "Weatherproof IP66 enclosure with knockouts and DIN-rail mount.",
     description:
-      "Durable kraft boxes designed to protect products during storage and transportation.",
-
-    price: 1.25,
-
+      "Durable, flame-retardant electrical junction box built to protect connections and splitters in outdoor and industrial environments.",
+    price: 24.50,
     unit: "box",
-
-    moq: 300,
-
-    category: "Shipping",
-
+    moq: 1,
+    category: "Circuit Protection",
     images: [bag1, bag2, bag3, bag4],
   },
-
   {
     id: 3,
-
-    slug: "custom-food-packaging",
-
-    name: "Custom Food Packaging",
-
-    subtitle: "Safe and customizable packaging solutions for food businesses.",
-
+    slug: "copper-cable",
+    name: "Modular 2-Gang Switch & 16A Socket Combo",
+    subtitle: "Polycarbonate faceplate with surge-protected brass terminals.",
     description:
-      "Premium food packaging available with custom sizes, branding and printing options.",
-
-    price: 0.65,
-
+      "Premium modular switch and socket designed for modern architectural aesthetics and long-lasting safety performance.",
+    price: 14.80,
     unit: "piece",
-
-    moq: 1000,
-
-    category: "Food Packaging",
+    moq: 5,
+    category: "Switches & Sockets",
     images: [bag1, bag2, bag3, bag4],
   },
 ];
 
 export const sizeChart = [
   {
-    size: "Small",
-    dimensions: `8" × 5" × 10"`,
-    bestFor: "Café pastries, small retail items, deli portions",
+    size: "1.5 mm²",
+    dimensions: "15A / 230V Rating",
+    bestFor: "Lighting circuits, low-power fans, domestic control wiring",
   },
   {
-    size: "Medium",
-    dimensions: `10" × 6" × 12"`,
-    bestFor: "Most popular — standard takeaway and retail orders",
+    size: "2.5 mm²",
+    dimensions: "20A / 230V Rating",
+    bestFor: "Standard ring mains, wall sockets, residential AC units",
   },
   {
-    size: "Large",
-    dimensions: `12" × 7" × 14"`,
-    bestFor: "Larger orders, multi-item retail, catering",
+    size: "4.0 mm²",
+    dimensions: "30A / 230-415V Rating",
+    bestFor: "High-power kitchen appliances, water heaters, heavy sub-circuits",
+  },
+  {
+    size: "6.0 mm²",
+    dimensions: "40A / 415V Rating",
+    bestFor: "Main service feeder lines, commercial HVAC, workshop distribution",
   },
 ];
 
 export const bagFeatures = [
   {
-    icon: Recycle,
-    title: "Eco-Friendly Materials",
-    description: "Sustainable packaging options",
+    icon: ShieldCheck,
+    title: "Safety Certified",
+    description: "Fully compliant with IEC & UL standards",
   },
   {
     icon: Palette,
-    title: "Custom Printing",
-    description: "Add your brand and design",
+    title: "Custom Lengths",
+    description: "Tailored cable spools and project cuts",
   },
   {
     icon: PackageCheck,
-    title: "Strong & Durable",
-    description: "Built to carry with confidence",
+    title: "Pure Copper Core",
+    description: "99.9% electrolytic oxygen-free copper",
   },
   {
     icon: Truck,
-    title: "Bulk Order Delivery",
-    description: "Reliable delivery for your business",
+    title: "Direct Site Delivery",
+    description: "Fast dispatch direct to your work site",
   },
   {
-    icon: ShieldCheck,
-    title: "Quality Assured",
-    description: "Consistent quality in every order",
+    icon: RotateCcw,
+    title: "5-Year Warranty",
+    description: "Guaranteed quality and performance",
   },
 ];
 
@@ -171,90 +147,90 @@ export const bagExamples = [
   {
     id: 1,
     image: bag1,
-    alt: "Custom printed Eclipse paper bag",
+    alt: "Commercial electrical distribution board installation",
   },
   {
     id: 2,
     image: bag2,
-    alt: "Content That Clicks printed paper bag",
+    alt: "Modern modular wall switches and socket plate",
   },
   {
     id: 3,
     image: bag3,
-    alt: "Sweet Coffee Break printed paper bag",
+    alt: "High-bay LED warehouse lighting installation",
   },
   {
     id: 4,
     image: bag4,
-    alt: "Book Fair custom printed paper bag",
+    alt: "Digital multimeter diagnostics and circuit testing",
   },
 ];
 
 export const productFaqs = [
   {
     id: 1,
-    question: "What is the minimum order quantity?",
+    question: "What is the minimum order quantity (MOQ)?",
     answer:
-      "The minimum order quantity varies depending on the product, size, material and customization requirements. MOQ details are shown on each product page.",
+      "MOQ depends on the product category. Cables are supplied by the 100m roll or drum, while switches and breakers can be ordered individually or in contractor packs of 10.",
   },
   {
     id: 2,
-    question: "Can I customize the product with my logo?",
+    question: "Are technical specifications and compliance certificates provided?",
     answer:
-      "Yes. We offer custom printing and branding options for selected packaging products. You can contact us with your logo, artwork and quantity requirements.",
+      "Yes. Every product includes manufacturer data sheets, CE/IEC conformity declarations, and safety testing documentation.",
   },
   {
     id: 3,
-    question: "What materials are available?",
+    question: "Do you offer custom cable cuts and pre-configured distribution panels?",
     answer:
-      "Depending on the product, we offer kraft paper, coated paper, recycled materials and other packaging options designed for different business needs.",
+      "Yes. We offer precision cable cuts for heavy-gauge conductors and can pre-assemble DIN-rail breakers according to your single-line electrical drawings.",
   },
   {
     id: 4,
-    question: "How long does production and delivery take?",
+    question: "How quickly can items be delivered to active job sites?",
     answer:
-      "Production time depends on the order quantity and customization requirements. Once your requirements are confirmed, we will provide an estimated production and delivery timeline.",
+      "Stock components are dispatched same-day, with next-day express job-site courier delivery available across all service zones.",
   },
   {
     id: 5,
-    question: "Can I request a custom size?",
+    question: "Can contractors get trade credit and volume discounts?",
     answer:
-      "Yes. For bulk and custom orders, we can discuss different sizes, materials, printing and finishing options based on your packaging requirements.",
+      "Yes. Licensed electricians and contracting firms qualify for tiered volume pricing, trade credit accounts, and designated project managers.",
   },
   {
     id: 6,
-    question: "How can I get a quote?",
+    question: "How do I request a project bill-of-materials (BOM) quote?",
     answer:
-      "You can use the Get a Quote button on the product page and send us your required quantity, size and customization details. Our team will get back to you with pricing.",
+      "Use the 'Get a Quote' button or submit your product requirements via our contact page. Our engineering sales team will provide an itemized quote within 24 hours.",
   },
 ];
 
 export const initialCartItems: CartItem[] = [
   {
     id: 1,
-    name: "Premium Custom Paper Bags",
+    name: "Pure Copper Cable 2.5mm² (100m Roll)",
     image: bag4,
-    price: 0.85,
-    quantity: 500,
-    unit: "piece",
-    variant: "Kraft Paper",
+    price: 68.50,
+    quantity: 2,
+    unit: "roll",
+    variant: "Blue / Neutral",
   },
   {
     id: 2,
-    name: "Printed Flat Handle Bags",
+    name: "Modular 2-Gang Switch & 16A Socket",
     image: bag3,
-    price: 0.95,
-    quantity: 300,
+    price: 14.80,
+    quantity: 10,
     unit: "piece",
-    variant: "Custom Print",
+    variant: "Matte White",
   },
   {
     id: 3,
-    name: "Eco-Friendly Carry Bags",
+    name: "Heavy-Duty Electrical Junction & Enclosure Box",
     image: bag1,
-    price: 0.75,
-    quantity: 500,
-    unit: "piece",
-    variant: "Recycled Paper",
+    price: 24.50,
+    quantity: 4,
+    unit: "box",
+    variant: "IP66 Weatherproof",
   },
 ];

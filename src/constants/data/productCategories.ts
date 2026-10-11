@@ -7,63 +7,66 @@ import material_3 from "@/assets/hero/howitworks_2.png";
 import material_4 from "@/assets/hero/material_4.png";
 import material_5 from "@/assets/hero/material.png";
 
-import category_1 from "@/assets/products/Corrugated.jpg";
-import category_2 from "@/assets/products/Paper.jpg";
-import category_3 from "@/assets/products/eco.jpg";
-import category_4 from "@/assets/products/box.jpg";
-import category_5 from "@/assets/products/food.jpg";
-import category_6 from "@/assets/products/pizza.jpg";
-import category_7 from "@/assets/products/Protective.jpg";
-import category_8 from "@/assets/products/hero-packaging.png";
-import category_10 from "@/assets/products/paperbag.png";
+import category_1 from "@/assets/products/7kt_meter_cat_image.webp";
+import category_2 from "@/assets/products/ac_vfd_drive_cat_image.webp";
+import category_3 from "@/assets/products/accl_cat_image.webp";
+import category_4 from "@/assets/products/compact_ac_fans_cat_image.webp";
+import category_5 from "@/assets/products/mcb_cat_image.webp";
+import category_6 from "@/assets/products/mccb_cat_image.webp";
+import category_7 from "@/assets/products/mpcb__cat_image.webp";
+import category_8 from "@/assets/products/mcb_cat_image.webp";
+import category_10 from "@/assets/products/switches_and_sockets_cat_image.webp";
+import category_11 from "@/assets/products/testing_and_measuring_Instrument_cat_image.webp";
+import category_12 from "@/assets/products/usb_sockets_cat_image.webp";
+import category_13 from "@/assets/products/wires_and_cables_cat_image.webp";
 
 export const productCategories: ProductCategory[] = [
   {
     id: 1,
-    title: "Premium Paper",
+    title: "Copper & Armored Cables",
     subtitle: "COLLECTION",
     description:
-      "Elegant paper packaging designed to create a premium unboxing experience for modern brands.",
-    image: material,
-  },
-  {
-    id: 2,
-    title: "Industrial Kraft",
-    subtitle: "COLLECTION",
-    description:
-      "Strong and durable kraft packaging solutions built for industrial and heavy-duty applications.",
+      "Certified copper building wire, flexible cords, and industrial armored cables for safe power distribution.",
     image: material_1,
   },
   {
-    id: 3,
-    title: "Structured Shopping",
+    id: 2,
+    title: "Modular Switches & Sockets",
     subtitle: "COLLECTION",
     description:
-      "Rigid and luxurious shopping bags designed to give your customers a memorable brand experience.",
+      "Modern modular faceplates, weatherproof outdoor switches, and high-amperage industrial outlets.",
+    image: material,
+  },
+  {
+    id: 3,
+    title: "Circuit Breakers & Protection",
+    subtitle: "COLLECTION",
+    description:
+      "Miniature circuit breakers, RCCBs, surge protection devices, and heavy-duty distribution boards.",
     image: material_2,
   },
   {
     id: 4,
-    title: "Custom Inserts & Details",
+    title: "LED Commercial Luminaires",
     subtitle: "COLLECTION",
     description:
-      "Tailored inserts, finishes and structural details designed to perfectly protect and present your products.",
+      "High-output LED floodlights, architectural slim downlights, and energy-saving industrial high bays.",
     image: material_3,
   },
   {
     id: 5,
-    title: "Custom Inserts & Details",
+    title: "Diagnostic Tools & Testers",
     subtitle: "COLLECTION",
     description:
-      "Tailored inserts, finishes and structural details designed to perfectly protect and present your products.",
+      "True RMS multimeters, insulation testers, clamp meters, and certified 1000V VDE hand tools.",
     image: material_4,
   },
   {
     id: 6,
-    title: "Custom Inserts & Details",
+    title: "Smart Home & Automation",
     subtitle: "COLLECTION",
     description:
-      "Tailored inserts, finishes and structural details designed to perfectly protect and present your products.",
+      "Intelligent Wi-Fi dimmers, smart relays, power monitors, and wireless building control systems.",
     image: material_5,
   },
 ];
@@ -71,61 +74,79 @@ export const productCategories: ProductCategory[] = [
 export const productCatagory = [
   {
     id: 1,
-    title: "Paper Bags",
-    image: category_10,
+    title: "Power Cables",
+    image: category_11,
     href: "/products",
   },
   {
     id: 2,
-    title: "Kraft Paper Bags",
-    image: category_1,
+    title: "Power Cables",
+    image: category_12,
     href: "/products",
   },
   {
     id: 3,
-    title: "Flat Handle Bags",
-    image: category_2,
+    title: "Power Cables",
+    image: category_13,
     href: "/products",
   },
   {
     id: 4,
-    title: "Twisted Handle Bags",
-    image: category_3,
+    title: "Power Cables",
+    image: category_10,
     href: "/products",
   },
   {
     id: 5,
-    title: "Paper Boxes",
-    image: category_4,
+    title: "Modular Switches",
+    image: category_1,
     href: "/products",
   },
   {
     id: 6,
-    title: "Corrugated Boxes",
-    image: category_5,
+    title: "Circuit Breakers",
+    image: category_2,
     href: "/products",
   },
   {
     id: 7,
-    title: "Food Packaging",
-    image: category_7,
+    title: "LED Luminaires",
+    image: category_3,
     href: "/products",
   },
   {
     id: 8,
-    title: "Pizza Box",
-    image: category_6,
+    title: "Distribution Boards",
+    image: category_4,
     href: "/products",
   },
   {
     id: 9,
-    title: "Gift Boxes",
-    image: category_8,
+    title: "Conduit & Trunking",
+    image: category_5,
     href: "/products",
   },
   {
     id: 10,
-    title: "Protective Packaging",
+    title: "Testing Instruments",
+    image: category_7,
+    href: "/products",
+  },
+  {
+    id: 11,
+    title: "Industrial Sockets",
+    image: category_6,
+    href: "/products",
+  },
+  {
+    id: 12,
+    title: "Surge Protectors",
+    image: category_8,
+    href: "/products",
+  },
+  {
+    id: 13,
+    title: "Smart Automation",
     image: category_1,
     href: "/products",
   },

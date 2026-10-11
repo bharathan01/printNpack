@@ -7,110 +7,110 @@ import howItWorks_3 from "@/assets/hero/howitworks_3.png";
 export const materials = [
   {
     id: 1,
-    title: "Premium Coated Paper",
+    title: "Pure Electrolytic Copper",
     description:
-      "Smooth, durable and refined paper designed to deliver a premium look and feel for high-end packaging.",
+      "99.9% oxygen-free electrolytic copper conductor delivering maximum electrical conductivity, minimal heat loss, and superior longevity.",
     image: "/images/materials.jpg",
     details: [
       {
-        label: "Finish",
-        value: "Smooth",
+        label: "Conductivity",
+        value: "100% IACS",
       },
       {
-        label: "Weight",
-        value: "250 GSM",
+        label: "Purity",
+        value: "99.99%",
       },
       {
         label: "Best For",
-        value: "Luxury Packaging",
+        value: "Power Wiring",
       },
     ],
   },
 
   {
     id: 2,
-    title: "Recycled Industrial Kraft",
+    title: "Flame-Retardant Polycarbonate",
     description:
-      "Strong and sustainable kraft material with a natural texture, perfect for durable and eco-conscious packaging.",
+      "High-impact, heat-resistant engineering grade polymer engineered for modular switch faceplates, sockets, and distribution covers.",
     image: "/images/materials.jpg",
     details: [
       {
-        label: "Finish",
-        value: "Natural",
+        label: "Rating",
+        value: "UL94 V-0",
       },
       {
-        label: "Strength",
-        value: "High",
+        label: "Impact",
+        value: "High Toughness",
       },
       {
         label: "Best For",
-        value: "Shipping Boxes",
+        value: "Switch Plates",
       },
     ],
   },
 
   {
     id: 3,
-    title: "Biodegradable PLA",
+    title: "Rigid Heavy-Duty PVC",
     description:
-      "A modern biodegradable material created for environmentally responsible packaging without compromising quality.",
+      "Crush-resistant, non-conductive electrical conduit offering high mechanical protection and resistance to moisture and acids.",
     image: "/images/materials.jpg",
     details: [
       {
-        label: "Material",
-        value: "Plant Based",
+        label: "Dielectric",
+        value: "Non-Conductive",
       },
       {
-        label: "Eco Level",
-        value: "100%",
+        label: "Standard",
+        value: "IEC 61386",
       },
       {
         label: "Best For",
-        value: "Food Packaging",
+        value: "Conduit Runs",
       },
     ],
   },
 
   {
     id: 4,
-    title: "Textured Rigid Board",
+    title: "Galvanized Weatherproof Steel",
     description:
-      "Premium rigid board with a distinctive texture, offering exceptional structure and a sophisticated presentation.",
+      "Corrosion-resistant powder-coated enclosure steel providing IP66 environmental ingress protection for indoor and outdoor panels.",
     image: "/images/materials.jpg",
     details: [
       {
-        label: "Texture",
-        value: "Embossed",
+        label: "Ingress",
+        value: "IP66 Rated",
       },
       {
-        label: "Durability",
-        value: "Premium",
+        label: "Coating",
+        value: "Epoxy Powder",
       },
       {
         label: "Best For",
-        value: "Gift Boxes",
+        value: "Distribution Panels",
       },
     ],
   },
 
   {
     id: 5,
-    title: "Corrugated Cardboard",
+    title: "Architectural Grade LED Modules",
     description:
-      "Lightweight yet strong corrugated material designed to protect products during storage and transportation.",
+      "High-efficiency solid-state LED chips delivering superior color rendering, low harmonic distortion, and 50,000+ hour operational lifespan.",
     image: "/images/materials.jpg",
     details: [
       {
-        label: "Structure",
-        value: "Multi Layer",
+        label: "Efficiency",
+        value: "140 lm/W",
       },
       {
-        label: "Protection",
-        value: "High",
+        label: "CRI",
+        value: "> 90 Ra",
       },
       {
         label: "Best For",
-        value: "Shipping",
+        value: "Commercial Lighting",
       },
     ],
   },
@@ -119,27 +119,27 @@ export const materials = [
 export const processSteps = [
   {
     step: "01",
-    title: "Choose Your Packaging",
+    title: "Select Electrical Supplies",
     description:
-      "Browse our range of packaging products and select the size, material, and quantity that fits your business.",
+      "Browse our comprehensive inventory of certified wiring, circuit breakers, modular accessories, and commercial fixtures.",
     icon: ClipboardList,
     image: howItWorks_1,
     featured: false,
   },
   {
     step: "02",
-    title: "Customize Your Order",
+    title: "Specify Ratings & Volume",
     description:
-      "Add your branding, custom printing, specifications, and product requirements for a packaging solution made for you.",
+      "Select amperage, wire gauges, voltage specifications, or request bulk contractor quantity pricing tailored to your job.",
     icon: PackageSearch,
     image: howItWorks_2,
     featured: true,
   },
   {
     step: "03",
-    title: "We Deliver to You",
+    title: "Direct Job-Site Delivery",
     description:
-      "Once your order is ready, we carefully pack and deliver your products safely to your business or preferred location.",
+      "Once confirmed, your order is inspected, packed securely, and dispatched directly to your job site or facility.",
     icon: Truck,
     image: howItWorks_3,
     featured: false,
@@ -149,144 +149,144 @@ export const processSteps = [
 export const productList: ProductListItem[] = [
   {
     id: 1,
-    name: "Pizza Boxes Ireland",
+    name: "2.5mm² Twin & Earth Copper Cable (100m)",
     description:
-      "Custom printed and wholesale pizza boxes designed for restaurants and food businesses.",
-    price: 0.45,
-    image: "/images/paperbag.png",
-    href: "/products/pizza-boxes",
+      "High-grade electrolytic copper cable with dual PVC insulation for general power circuits.",
+    price: 68.50,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
   {
     id: 2,
-    name: "Pizza Boxes with Logo",
+    name: "Double Pole 32A Miniature Circuit Breaker",
     description:
-      "Custom printed branded pizza boxes to make your business stand out.",
-    price: 0.65,
-    image: "/images/paperbag.png",
-    href: "/products/custom-pizza-boxes",
+      "Type C tripping curve with 10kA breaking capacity for dependable residential and commercial protection.",
+    price: 18.25,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
   {
     id: 3,
-    name: "Paper Bags Ireland",
+    name: "Modular 2-Gang Switch & 16A Socket Combo",
     description:
-      "Printed and plain paper bags available in multiple sizes and finishes.",
-    price: 0.55,
-    image: "/images/paperbag.png",
-    href: "/products/paper-bags",
+      "Flame-retardant matte polycarbonate faceplate with solid brass contact terminals.",
+    price: 14.80,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
   {
     id: 4,
-    name: "Paper Bags Ireland",
+    name: "100W IP66 Commercial LED Floodlight",
     description:
-      "Printed and plain paper bags available in multiple sizes and finishes.",
-    price: 0.55,
-    image: "/images/paperbag.png",
-    href: "/products/paper-bags",
+      "High-lumen outdoor security fixture with die-cast aluminum heat sink and surge protection.",
+    price: 49.99,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
   {
     id: 5,
-    name: "Paper Bags Ireland",
+    name: "Digital Auto-Ranging Multimeter (True RMS)",
     description:
-      "Printed and plain paper bags available in multiple sizes and finishes.",
-    price: 0.55,
-    image: "/images/paperbag.png",
-    href: "/products/paper-bags",
+      "Precision CAT III 1000V diagnostic meter for voltage, current, resistance, and continuity testing.",
+    price: 79.00,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
   {
     id: 6,
-    name: "Paper Bags Ireland",
+    name: "8-Way Weatherproof Distribution Board",
     description:
-      "Printed and plain paper bags available in multiple sizes and finishes.",
-    price: 0.55,
-    image: "/images/paperbag.png",
-    href: "/products/paper-bags",
+      "Surface-mounted din-rail enclosure with transparent door and integrated neutral/earth bars.",
+    price: 36.50,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
   {
     id: 7,
-    name: "Paper Bags Ireland",
+    name: "Heavy-Duty 25mm Rigid PVC Conduit (3m)",
     description:
-      "Printed and plain paper bags available in multiple sizes and finishes.",
-    price: 0.55,
-    image: "/images/paperbag.png",
-    href: "/products/paper-bags",
+      "High-impact non-conductive electrical conduit pipe for surface and concealed cable protection.",
+    price: 6.20,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
   {
     id: 8,
-    name: "Paper Bags Ireland",
+    name: "Smart Wi-Fi Touch Wall Dimmer Switch",
     description:
-      "Printed and plain paper bags available in multiple sizes and finishes.",
-    price: 0.55,
-    image: "/images/paperbag.png",
-    href: "/products/paper-bags",
+      "Smooth dimming control compatible with LED loads, smartphone app, and voice automation.",
+    price: 28.50,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
   {
     id: 9,
-    name: "Paper Bags Ireland",
+    name: "4-Core Armored SWA Underground Cable (50m)",
     description:
-      "Printed and plain paper bags available in multiple sizes and finishes.",
-    price: 0.55,
-    image: "/images/paperbag.png",
-    href: "/products/paper-bags",
+      "Steel wire armored heavy-duty power cable built for direct outdoor ground burial.",
+    price: 145.00,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
   {
     id: 10,
-    name: "Paper Bags Ireland",
+    name: "18W Slim Recessed LED Architectural Downlight",
     description:
-      "Printed and plain paper bags available in multiple sizes and finishes.",
-    price: 0.55,
-    image: "/images/paperbag.png",
-    href: "/products/paper-bags",
+      "Ultra-thin anti-glare ceiling fixture with selectable color temperature (3000K/4000K/6000K).",
+    price: 12.90,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
   {
     id: 11,
-    name: "Paper Bags Ireland",
+    name: "1000V VDE Insulated Electrician Tool Set",
     description:
-      "Printed and plain paper bags available in multiple sizes and finishes.",
-    price: 0.55,
-    image: "/images/paperbag.png",
-    href: "/products/paper-bags",
+      "6-piece ergonomic insulated screwdrivers and heavy-duty pliers certified for live wire safety.",
+    price: 64.00,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
   {
     id: 12,
-    name: "Paper Bags Ireland",
+    name: "Industrial 3-Phase Socket Outlet 32A 415V",
     description:
-      "Printed and plain paper bags available in multiple sizes and finishes.",
-    price: 0.55,
-    image: "/images/paperbag.png",
-    href: "/products/paper-bags",
+      "IP67 splashproof industrial interlocked connector for heavy machinery and workshop power.",
+    price: 32.00,
+    image: "/images/wires_and_cables_cat_image.webp",
+    href: "/products",
   },
 ];
 
 export const faqs = [
   {
     id: "01",
-    question: "Is there a free plan available?",
+    question: "Are your electrical products certified to international safety standards?",
     answer:
-      "Yes. You can explore our products and services and get started with the options that best fit your packaging requirements.",
+      "Yes. Every cable, breaker, switch, and luminaire in our catalog complies with international CE, UL, IEC, and RoHS safety regulations.",
   },
   {
     id: "02",
-    question: "Can I invite my team members?",
+    question: "Do you offer wholesale trade pricing for licensed contractors?",
     answer:
-      "Absolutely. You can invite your team members, assign roles, and collaborate efficiently throughout the process.",
+      "Absolutely. Licensed electrical contractors, builders, and facility managers qualify for tiered trade pricing and dedicated project invoicing.",
   },
   {
     id: "03",
-    question: "Does it integrate with other tools?",
+    question: "Can I request custom cable lengths or custom-configured panels?",
     answer:
-      "Yes. Our solutions can be adapted and integrated with the tools and workflows your business already uses.",
+      "Yes. We supply custom spools, precise wire cuts, and pre-wired distribution board assemblies tailored to your single-line schematics.",
   },
   {
     id: "04",
-    question: "Can I upgrade or downgrade my plan anytime?",
+    question: "What warranties do you provide on electrical equipment?",
     answer:
-      "Yes. You can update your requirements whenever your business needs change.",
+      "All products carry full manufacturer warranties ranging from 1 to 5 years, with hassle-free replacements on defective equipment.",
   },
   {
     id: "05",
-    question: "Is my project data secure?",
+    question: "How fast is job-site and warehouse delivery?",
     answer:
-      "Yes. We take security seriously and follow appropriate practices to help keep your project information protected.",
+      "We stock thousands of core electrical parts for same-day dispatch, offering express direct-to-site delivery to keep installations on schedule.",
   },
 ];
 
@@ -294,33 +294,33 @@ export const testimonials = [
   {
     id: 1,
     quote:
-      "The packaging quality exceeded our expectations. Everything arrived exactly as designed and gave our products a much more premium feel.",
-    name: "Emma Rodriguez",
-    role: "Boutique Owner",
+      "The copper cabling and circuit breakers were top-tier quality. Our commercial wiring passed initial city inspection on the first round with zero flags.",
+    name: "David Miller",
+    role: "Master Electrician",
     image: "/images/testimonials/emma.jpg",
   },
   {
     id: 2,
     quote:
-      "Finally, a packaging partner that understands our brand. The customization process was simple, and the final result looked amazing.",
-    name: "Sarah Chen",
-    role: "Creative Director",
+      "VoltCraft is our primary distributor for commercial switchgear and panels. Reliable stock levels and prompt job-site deliveries keep our teams on schedule.",
+    name: "Marcus Vance",
+    role: "Electrical Contractor",
     image: "/images/testimonials/sarah.jpg",
   },
   {
     id: 3,
     quote:
-      "The quality and attention to detail are incredible. Every order has been consistent, reliable, and perfectly suited to our business.",
-    name: "Maria Santos",
-    role: "Brand Manager",
+      "Excellent commercial LED luminaires and modular switches. The mechanical feel of the switch plates is solid, and their technical support team was spot on.",
+    name: "Sarah Lin",
+    role: "Facility Operations Manager",
     image: "/images/testimonials/maria.jpg",
   },
   {
     id: 4,
     quote:
-      "From custom printing to delivery, the entire experience was smooth. Our customers immediately noticed the difference.",
-    name: "Jessica Park",
-    role: "E-commerce Founder",
+      "From heavy-duty armored underground cables to precision digital multimeters, every item arrived in pristine condition with all compliance spec sheets.",
+    name: "Alex Rivera",
+    role: "Infrastructure Engineer",
     image: "/images/testimonials/jessica.jpg",
   },
 ];

@@ -24,7 +24,7 @@ export default function HeroSection() {
         {/* Background Image */}
         <Image
           src={hero}
-          alt="Packaging products"
+          alt="Electrical equipment and supplies"
           fill
           priority
           className="object-cover object-center"
@@ -48,14 +48,14 @@ export default function HeroSection() {
         <div className="relative z-10 w-full">
           <div className="max-w-[720px]">
             <h1 className="display-1 text-brand-white">
-              Packaging That
+              Powering Projects
               <br />
-              Transforms Your Brand.
+              With Precision.
             </h1>
 
             <p className="mt-7 max-w-[430px] body-lg text-brand-white-muted">
-              Premium, custom-engineered packaging solutions designed to elevate
-              the unboxing experience and leave a lasting impression.
+              Industry-grade electrical supplies, cables, switches, circuit
+              breakers, and tools engineered for performance, safety, and longevity.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">

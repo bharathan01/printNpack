@@ -20,7 +20,7 @@ export default function HowItWorksSection() {
                 lg:text-[44px]
               "
             >
-              Packaging made simple for your business.
+              Electrical supplies made simple for your project.
             </h2>
           </div>
 
@@ -29,13 +29,12 @@ export default function HowItWorksSection() {
               className="
                 max-w-[650px]
                 body-xl text-foreground sm:block
-            
               "
             >
-              From choosing the right packaging to customizing your products, we
-              make the entire ordering process simple and hassle-free. Whether
-              you need expert advice on material selection or precise artwork
-              adjustments, our specialists are here to assist at every step.
+              From selecting the right wire gauge to configuring distribution boards, we
+              make the ordering process simple and reliable. Whether you need technical
+              advice on load requirements or trade supply for contractors, our
+              specialists are here to assist at every step.
             </p>
           </div>
         </div>
